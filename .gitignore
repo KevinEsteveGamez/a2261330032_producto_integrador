@@ -1,0 +1,19 @@
+# Binarios compilados y temporales
+*.class
+*.exe
+*.pdb
+*.o
+/build_tmp/
+/rust/target/
+/rust/Cargo.lock
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# IDE / Sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

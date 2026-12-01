@@ -1,0 +1,413 @@
+[package]
+name = "producto_integrador_algoritmos"
+version = "1.0.0"
+edition = "2021"
+description = "102 algoritmos de Fundamentos de Programacion implementados en Rust"
+
+[[bin]]
+name = "problema_001"
+path = "cap02_secuencial/problema_001.rs"
+
+[[bin]]
+name = "problema_002"
+path = "cap02_secuencial/problema_002.rs"
+
+[[bin]]
+name = "problema_003"
+path = "cap02_secuencial/problema_003.rs"
+
+[[bin]]
+name = "problema_004"
+path = "cap02_secuencial/problema_004.rs"
+
+[[bin]]
+name = "problema_005"
+path = "cap02_secuencial/problema_005.rs"
+
+[[bin]]
+name = "problema_006"
+path = "cap02_secuencial/problema_006.rs"
+
+[[bin]]
+name = "problema_007"
+path = "cap02_secuencial/problema_007.rs"
+
+[[bin]]
+name = "problema_008"
+path = "cap02_secuencial/problema_008.rs"
+
+[[bin]]
+name = "problema_009"
+path = "cap02_secuencial/problema_009.rs"
+
+[[bin]]
+name = "problema_010"
+path = "cap02_secuencial/problema_010.rs"
+
+[[bin]]
+name = "problema_011"
+path = "cap03_selectiva_simple_doble/problema_011.rs"
+
+[[bin]]
+name = "problema_012"
+path = "cap03_selectiva_simple_doble/problema_012.rs"
+
+[[bin]]
+name = "problema_013"
+path = "cap03_selectiva_simple_doble/problema_013.rs"
+
+[[bin]]
+name = "problema_014"
+path = "cap03_selectiva_simple_doble/problema_014.rs"
+
+[[bin]]
+name = "problema_015"
+path = "cap03_selectiva_simple_doble/problema_015.rs"
+
+[[bin]]
+name = "problema_016"
+path = "cap03_selectiva_simple_doble/problema_016.rs"
+
+[[bin]]
+name = "problema_017"
+path = "cap03_selectiva_simple_doble/problema_017.rs"
+
+[[bin]]
+name = "problema_018"
+path = "cap03_selectiva_simple_doble/problema_018.rs"
+
+[[bin]]
+name = "problema_019"
+path = "cap03_selectiva_simple_doble/problema_019.rs"
+
+[[bin]]
+name = "problema_020"
+path = "cap03_selectiva_simple_doble/problema_020.rs"
+
+[[bin]]
+name = "problema_021"
+path = "cap03_selectiva_simple_doble/problema_021.rs"
+
+[[bin]]
+name = "problema_022"
+path = "cap03_selectiva_simple_doble/problema_022.rs"
+
+[[bin]]
+name = "problema_023"
+path = "cap03_selectiva_simple_doble/problema_023.rs"
+
+[[bin]]
+name = "problema_024"
+path = "cap03_selectiva_simple_doble/problema_024.rs"
+
+[[bin]]
+name = "problema_025"
+path = "cap03_selectiva_simple_doble/problema_025.rs"
+
+[[bin]]
+name = "problema_026"
+path = "cap04_selectiva_multiple/problema_026.rs"
+
+[[bin]]
+name = "problema_027"
+path = "cap04_selectiva_multiple/problema_027.rs"
+
+[[bin]]
+name = "problema_028"
+path = "cap04_selectiva_multiple/problema_028.rs"
+
+[[bin]]
+name = "problema_029"
+path = "cap04_selectiva_multiple/problema_029.rs"
+
+[[bin]]
+name = "problema_030"
+path = "cap04_selectiva_multiple/problema_030.rs"
+
+[[bin]]
+name = "problema_031"
+path = "cap04_selectiva_multiple/problema_031.rs"
+
+[[bin]]
+name = "problema_032"
+path = "cap04_selectiva_multiple/problema_032.rs"
+
+[[bin]]
+name = "problema_033"
+path = "cap04_selectiva_multiple/problema_033.rs"
+
+[[bin]]
+name = "problema_034"
+path = "cap04_selectiva_multiple/problema_034.rs"
+
+[[bin]]
+name = "problema_035"
+path = "cap04_selectiva_multiple/problema_035.rs"
+
+[[bin]]
+name = "problema_036"
+path = "cap04_selectiva_multiple/problema_036.rs"
+
+[[bin]]
+name = "problema_037"
+path = "cap04_selectiva_multiple/problema_037.rs"
+
+[[bin]]
+name = "problema_038"
+path = "cap04_selectiva_multiple/problema_038.rs"
+
+[[bin]]
+name = "problema_039"
+path = "cap04_selectiva_multiple/problema_039.rs"
+
+[[bin]]
+name = "problema_040"
+path = "cap04_selectiva_multiple/problema_040.rs"
+
+[[bin]]
+name = "problema_041"
+path = "cap05_repetitiva_mientras/problema_041.rs"
+
+[[bin]]
+name = "problema_042"
+path = "cap05_repetitiva_mientras/problema_042.rs"
+
+[[bin]]
+name = "problema_043"
+path = "cap05_repetitiva_mientras/problema_043.rs"
+
+[[bin]]
+name = "problema_044"
+path = "cap05_repetitiva_mientras/problema_044.rs"
+
+[[bin]]
+name = "problema_045"
+path = "cap05_repetitiva_mientras/problema_045.rs"
+
+[[bin]]
+name = "problema_046"
+path = "cap05_repetitiva_mientras/problema_046.rs"
+
+[[bin]]
+name = "problema_047"
+path = "cap05_repetitiva_mientras/problema_047.rs"
+
+[[bin]]
+name = "problema_048"
+path = "cap05_repetitiva_mientras/problema_048.rs"
+
+[[bin]]
+name = "problema_049"
+path = "cap05_repetitiva_mientras/problema_049.rs"
+
+[[bin]]
+name = "problema_050"
+path = "cap05_repetitiva_mientras/problema_050.rs"
+
+[[bin]]
+name = "problema_051"
+path = "cap05_repetitiva_mientras/problema_051.rs"
+
+[[bin]]
+name = "problema_052"
+path = "cap05_repetitiva_mientras/problema_052.rs"
+
+[[bin]]
+name = "problema_053"
+path = "cap05_repetitiva_mientras/problema_053.rs"
+
+[[bin]]
+name = "problema_054"
+path = "cap05_repetitiva_mientras/problema_054.rs"
+
+[[bin]]
+name = "problema_055"
+path = "cap05_repetitiva_mientras/problema_055.rs"
+
+[[bin]]
+name = "problema_056"
+path = "cap06_repetitiva_para/problema_056.rs"
+
+[[bin]]
+name = "problema_057"
+path = "cap06_repetitiva_para/problema_057.rs"
+
+[[bin]]
+name = "problema_058"
+path = "cap06_repetitiva_para/problema_058.rs"
+
+[[bin]]
+name = "problema_059"
+path = "cap06_repetitiva_para/problema_059.rs"
+
+[[bin]]
+name = "problema_060"
+path = "cap06_repetitiva_para/problema_060.rs"
+
+[[bin]]
+name = "problema_061"
+path = "cap06_repetitiva_para/problema_061.rs"
+
+[[bin]]
+name = "problema_062"
+path = "cap06_repetitiva_para/problema_062.rs"
+
+[[bin]]
+name = "problema_063"
+path = "cap06_repetitiva_para/problema_063.rs"
+
+[[bin]]
+name = "problema_064"
+path = "cap06_repetitiva_para/problema_064.rs"
+
+[[bin]]
+name = "problema_065"
+path = "cap06_repetitiva_para/problema_065.rs"
+
+[[bin]]
+name = "problema_066"
+path = "cap06_repetitiva_para/problema_066.rs"
+
+[[bin]]
+name = "problema_067"
+path = "cap06_repetitiva_para/problema_067.rs"
+
+[[bin]]
+name = "problema_068"
+path = "cap06_repetitiva_para/problema_068.rs"
+
+[[bin]]
+name = "problema_069"
+path = "cap06_repetitiva_para/problema_069.rs"
+
+[[bin]]
+name = "problema_070"
+path = "cap06_repetitiva_para/problema_070.rs"
+
+[[bin]]
+name = "problema_071"
+path = "cap07_arreglos_vectores_matrices/problema_071.rs"
+
+[[bin]]
+name = "problema_072"
+path = "cap07_arreglos_vectores_matrices/problema_072.rs"
+
+[[bin]]
+name = "problema_073"
+path = "cap07_arreglos_vectores_matrices/problema_073.rs"
+
+[[bin]]
+name = "problema_074"
+path = "cap07_arreglos_vectores_matrices/problema_074.rs"
+
+[[bin]]
+name = "problema_075"
+path = "cap07_arreglos_vectores_matrices/problema_075.rs"
+
+[[bin]]
+name = "problema_076"
+path = "cap07_arreglos_vectores_matrices/problema_076.rs"
+
+[[bin]]
+name = "problema_077"
+path = "cap07_arreglos_vectores_matrices/problema_077.rs"
+
+[[bin]]
+name = "problema_078"
+path = "cap07_arreglos_vectores_matrices/problema_078.rs"
+
+[[bin]]
+name = "problema_079"
+path = "cap07_arreglos_vectores_matrices/problema_079.rs"
+
+[[bin]]
+name = "problema_080"
+path = "cap07_arreglos_vectores_matrices/problema_080.rs"
+
+[[bin]]
+name = "problema_081"
+path = "cap07_arreglos_vectores_matrices/problema_081.rs"
+
+[[bin]]
+name = "problema_082"
+path = "cap07_arreglos_vectores_matrices/problema_082.rs"
+
+[[bin]]
+name = "problema_083"
+path = "cap07_arreglos_vectores_matrices/problema_083.rs"
+
+[[bin]]
+name = "problema_084"
+path = "cap07_arreglos_vectores_matrices/problema_084.rs"
+
+[[bin]]
+name = "problema_085"
+path = "cap07_arreglos_vectores_matrices/problema_085.rs"
+
+[[bin]]
+name = "problema_086"
+path = "cap08_cadenas_caracteres/problema_086.rs"
+
+[[bin]]
+name = "problema_087"
+path = "cap08_cadenas_caracteres/problema_087.rs"
+
+[[bin]]
+name = "problema_088"
+path = "cap08_cadenas_caracteres/problema_088.rs"
+
+[[bin]]
+name = "problema_089"
+path = "cap08_cadenas_caracteres/problema_089.rs"
+
+[[bin]]
+name = "problema_090"
+path = "cap08_cadenas_caracteres/problema_090.rs"
+
+[[bin]]
+name = "problema_091"
+path = "cap08_cadenas_caracteres/problema_091.rs"
+
+[[bin]]
+name = "problema_092"
+path = "cap08_cadenas_caracteres/problema_092.rs"
+
+[[bin]]
+name = "problema_093"
+path = "cap08_cadenas_caracteres/problema_093.rs"
+
+[[bin]]
+name = "problema_094"
+path = "cap08_cadenas_caracteres/problema_094.rs"
+
+[[bin]]
+name = "problema_095"
+path = "cap08_cadenas_caracteres/problema_095.rs"
+
+[[bin]]
+name = "problema_096"
+path = "cap09_subalgoritmos/problema_096.rs"
+
+[[bin]]
+name = "problema_097"
+path = "cap09_subalgoritmos/problema_097.rs"
+
+[[bin]]
+name = "problema_098"
+path = "cap09_subalgoritmos/problema_098.rs"
+
+[[bin]]
+name = "problema_099"
+path = "cap09_subalgoritmos/problema_099.rs"
+
+[[bin]]
+name = "problema_100"
+path = "cap09_subalgoritmos/problema_100.rs"
+
+[[bin]]
+name = "problema_101"
+path = "cap09_subalgoritmos/problema_101.rs"
+
+[[bin]]
+name = "problema_102"
+path = "cap09_subalgoritmos/problema_102.rs"

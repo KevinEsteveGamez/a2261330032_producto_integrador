@@ -1,0 +1,3781 @@
+{
+  "total_programas": 510,
+  "exitosos": 510,
+  "fallidos": 0,
+  "resultados": {
+    "1": {
+      "pseint": {
+        "archivo": "pseint/cap02_secuencial/problema_001.psc",
+        "comando": "pseint problema_001.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 568\nNumero 2: > 454\n\nSuma: 1022",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap02_secuencial/Problema001.java",
+        "comando": "javac Problema001.java && java Problema001",
+        "corrida": "Numero 1: 568\nNumero 2: 454\n\nSuma: 1022",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap02_secuencial/Problema001.cs",
+        "comando": "csc Problema001.cs && Problema001.exe",
+        "corrida": "Numero 1: 568\nNumero 2: 454\n\nSuma: 1022",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap02_secuencial/problema_001.py",
+        "comando": "python problema_001.py",
+        "corrida": "Numero 1: 568\nNumero 2: 454\n\nSuma: 1022",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap02_secuencial/problema_001.rs",
+        "comando": "rustc problema_001.rs && problema_001.exe",
+        "corrida": "Numero 1: 568\nNumero 2: 454\n\nSuma: 1022",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "2": {
+      "pseint": {
+        "archivo": "pseint/cap02_secuencial/problema_002.psc",
+        "comando": "pseint problema_002.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 11\nNumero 2: > 4\n\nCociente: 2\nResiduo: 3",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap02_secuencial/Problema002.java",
+        "comando": "javac Problema002.java && java Problema002",
+        "corrida": "Numero 1: 11\nNumero 2: 4\n\nCociente: 2\nResiduo: 3",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap02_secuencial/Problema002.cs",
+        "comando": "csc Problema002.cs && Problema002.exe",
+        "corrida": "Numero 1: 11\nNumero 2: 4\n\nCociente: 2\nResiduo: 3",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap02_secuencial/problema_002.py",
+        "comando": "python problema_002.py",
+        "corrida": "Numero 1: 11\nNumero 2: 4\n\nCociente: 2\nResiduo: 3",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap02_secuencial/problema_002.rs",
+        "comando": "rustc problema_002.rs && problema_002.exe",
+        "corrida": "Numero 1: 11\nNumero 2: 4\n\nCociente: 2\nResiduo: 3",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "3": {
+      "pseint": {
+        "archivo": "pseint/cap02_secuencial/problema_003.psc",
+        "comando": "pseint problema_003.psc --nouser --noinput ...",
+        "corrida": "Valor de venta: > 100\n\nIGV: 19\nPrecio de venta: 119",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap02_secuencial/Problema003.java",
+        "comando": "javac Problema003.java && java Problema003",
+        "corrida": "Valor de venta: 100\n\nIGV: 19.0\nPrecio de venta: 119.0",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap02_secuencial/Problema003.cs",
+        "comando": "csc Problema003.cs && Problema003.exe",
+        "corrida": "Valor de venta: 100\n\nIGV: 19\nPrecio de venta: 119",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap02_secuencial/problema_003.py",
+        "comando": "python problema_003.py",
+        "corrida": "Valor de venta: 100\n\nIGV: 19.0\nPrecio de venta: 119.0",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap02_secuencial/problema_003.rs",
+        "comando": "rustc problema_003.rs && problema_003.exe",
+        "corrida": "Valor de venta: 100\n\nIGV: 19\nPrecio de venta: 119",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "4": {
+      "pseint": {
+        "archivo": "pseint/cap02_secuencial/problema_004.psc",
+        "comando": "pseint problema_004.psc --nouser --noinput ...",
+        "corrida": "a: > 5\nn: > 10\n\nPotencia: 9765625",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap02_secuencial/Problema004.java",
+        "comando": "javac Problema004.java && java Problema004",
+        "corrida": "a: 5\nn: 10\n\nPotencia: 9765625",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap02_secuencial/Problema004.cs",
+        "comando": "csc Problema004.cs && Problema004.exe",
+        "corrida": "a: 5\nn: 10\n\nPotencia: 9765625",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap02_secuencial/problema_004.py",
+        "comando": "python problema_004.py",
+        "corrida": "a: 5\nn: 10\n\nPotencia: 9765625",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap02_secuencial/problema_004.rs",
+        "comando": "rustc problema_004.rs && problema_004.exe",
+        "corrida": "a: 5\nn: 10\n\nPotencia: 9765625",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "5": {
+      "pseint": {
+        "archivo": "pseint/cap02_secuencial/problema_005.psc",
+        "comando": "pseint problema_005.psc --nouser --noinput ...",
+        "corrida": "a: > 9765625\nn: > 10\n\nRadicacion: 5",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap02_secuencial/Problema005.java",
+        "comando": "javac Problema005.java && java Problema005",
+        "corrida": "a: 9765625\nn: 10\n\nRadicacion: 5",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap02_secuencial/Problema005.cs",
+        "comando": "csc Problema005.cs && Problema005.exe",
+        "corrida": "a: 9765625\nn: 10\n\nRadicacion: 5",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap02_secuencial/problema_005.py",
+        "comando": "python problema_005.py",
+        "corrida": "a: 9765625\nn: 10\n\nRadicacion: 5",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap02_secuencial/problema_005.rs",
+        "comando": "rustc problema_005.rs && problema_005.exe",
+        "corrida": "a: 9765625\nn: 10\n\nRadicacion: 5",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "6": {
+      "pseint": {
+        "archivo": "pseint/cap02_secuencial/problema_006.psc",
+        "comando": "pseint problema_006.psc --nouser --noinput ...",
+        "corrida": "Numero: > 12345\n\nInverso: 54321",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap02_secuencial/Problema006.java",
+        "comando": "javac Problema006.java && java Problema006",
+        "corrida": "Numero: 12345\n\nInverso: 54321",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap02_secuencial/Problema006.cs",
+        "comando": "csc Problema006.cs && Problema006.exe",
+        "corrida": "Numero: 12345\n\nInverso: 54321",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap02_secuencial/problema_006.py",
+        "comando": "python problema_006.py",
+        "corrida": "Numero: 12345\n\nInverso: 54321",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap02_secuencial/problema_006.rs",
+        "comando": "rustc problema_006.rs && problema_006.exe",
+        "corrida": "Numero: 12345\n\nInverso: 54321",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "7": {
+      "pseint": {
+        "archivo": "pseint/cap02_secuencial/problema_007.psc",
+        "comando": "pseint problema_007.psc --nouser --noinput ...",
+        "corrida": "Numero: > 5\n\nSuma: 15",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap02_secuencial/Problema007.java",
+        "comando": "javac Problema007.java && java Problema007",
+        "corrida": "Numero: 5\n\nSuma: 15",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap02_secuencial/Problema007.cs",
+        "comando": "csc Problema007.cs && Problema007.exe",
+        "corrida": "Numero: 5\n\nSuma: 15",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap02_secuencial/problema_007.py",
+        "comando": "python problema_007.py",
+        "corrida": "Numero: 5\n\nSuma: 15",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap02_secuencial/problema_007.rs",
+        "comando": "rustc problema_007.rs && problema_007.exe",
+        "corrida": "Numero: 5\n\nSuma: 15",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "8": {
+      "pseint": {
+        "archivo": "pseint/cap02_secuencial/problema_008.psc",
+        "comando": "pseint problema_008.psc --nouser --noinput ...",
+        "corrida": "Capital: > 100\nTasa de interes: > 10\nTiempo: > 12\n\nInteres: 213.8428376721\nMonto: 313.8428376721",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap02_secuencial/Problema008.java",
+        "comando": "javac Problema008.java && java Problema008",
+        "corrida": "Capital: 100\nTasa de interes: 10\nTiempo: 12\n\nInteres: 213.843\nMonto: 313.843",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap02_secuencial/Problema008.cs",
+        "comando": "csc Problema008.cs && Problema008.exe",
+        "corrida": "Capital: 100\nTasa de interes: 10\nTiempo: 12\n\nInteres: 213.843\nMonto: 313.843",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap02_secuencial/problema_008.py",
+        "comando": "python problema_008.py",
+        "corrida": "Capital: 100\nTasa de interes: 10\nTiempo: 12\n\nInteres: 213.843\nMonto: 313.843",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap02_secuencial/problema_008.rs",
+        "comando": "rustc problema_008.rs && problema_008.exe",
+        "corrida": "Capital: 100\nTasa de interes: 10\nTiempo: 12\n\nInteres: 213.843\nMonto: 313.843",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "9": {
+      "pseint": {
+        "archivo": "pseint/cap02_secuencial/problema_009.psc",
+        "comando": "pseint problema_009.psc --nouser --noinput ...",
+        "corrida": "Radio: > 5\n\nArea: 78.53975",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap02_secuencial/Problema009.java",
+        "comando": "javac Problema009.java && java Problema009",
+        "corrida": "Radio: 5\n\nArea: 78.53975",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap02_secuencial/Problema009.cs",
+        "comando": "csc Problema009.cs && Problema009.exe",
+        "corrida": "Radio: 5\n\nArea: 78.53975",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap02_secuencial/problema_009.py",
+        "comando": "python problema_009.py",
+        "corrida": "Radio: 5\n\nArea: 78.53975",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap02_secuencial/problema_009.rs",
+        "comando": "rustc problema_009.rs && problema_009.exe",
+        "corrida": "Radio: 5\n\nArea: 78.53975",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "10": {
+      "pseint": {
+        "archivo": "pseint/cap02_secuencial/problema_010.psc",
+        "comando": "pseint problema_010.psc --nouser --noinput ...",
+        "corrida": "Tiempo en segundos: > 99999\n\nHora: 27\nMinuto: 46\nSegundo: 39",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap02_secuencial/Problema010.java",
+        "comando": "javac Problema010.java && java Problema010",
+        "corrida": "Tiempo en segundos: 99999\n\nHora: 27\nMinuto: 46\nSegundo: 39",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap02_secuencial/Problema010.cs",
+        "comando": "csc Problema010.cs && Problema010.exe",
+        "corrida": "Tiempo en segundos: 99999\n\nHora: 27\nMinuto: 46\nSegundo: 39",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap02_secuencial/problema_010.py",
+        "comando": "python problema_010.py",
+        "corrida": "Tiempo en segundos: 99999\n\nHora: 27\nMinuto: 46\nSegundo: 39",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap02_secuencial/problema_010.rs",
+        "comando": "rustc problema_010.rs && problema_010.exe",
+        "corrida": "Tiempo en segundos: 99999\n\nHora: 27\nMinuto: 46\nSegundo: 39",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "11": {
+      "pseint": {
+        "archivo": "pseint/cap03_selectiva_simple_doble/problema_011.psc",
+        "comando": "pseint problema_011.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 8\nNumero 2: > 5\n\nMayor: 8",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap03_selectiva_simple_doble/Problema011.java",
+        "comando": "javac Problema011.java && java Problema011",
+        "corrida": "Numero 1: 8\nNumero 2: 5\n\nMayor: 8",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap03_selectiva_simple_doble/Problema011.cs",
+        "comando": "csc Problema011.cs && Problema011.exe",
+        "corrida": "Numero 1: 8\nNumero 2: 5\n\nMayor: 8",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap03_selectiva_simple_doble/problema_011.py",
+        "comando": "python problema_011.py",
+        "corrida": "Numero 1: 8\nNumero 2: 5\n\nMayor: 8",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap03_selectiva_simple_doble/problema_011.rs",
+        "comando": "rustc problema_011.rs && problema_011.exe",
+        "corrida": "Numero 1: 8\nNumero 2: 5\n\nMayor: 8",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "12": {
+      "pseint": {
+        "archivo": "pseint/cap03_selectiva_simple_doble/problema_012.psc",
+        "comando": "pseint problema_012.psc --nouser --noinput ...",
+        "corrida": "Numero: > -5\n\nResultado: NEGATIVO",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap03_selectiva_simple_doble/Problema012.java",
+        "comando": "javac Problema012.java && java Problema012",
+        "corrida": "Numero: -5\n\nResultado: NEGATIVO",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap03_selectiva_simple_doble/Problema012.cs",
+        "comando": "csc Problema012.cs && Problema012.exe",
+        "corrida": "Numero: -5\n\nResultado: NEGATIVO",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap03_selectiva_simple_doble/problema_012.py",
+        "comando": "python problema_012.py",
+        "corrida": "Numero: -5\n\nResultado: NEGATIVO",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap03_selectiva_simple_doble/problema_012.rs",
+        "comando": "rustc problema_012.rs && problema_012.exe",
+        "corrida": "Numero: -5\n\nResultado: NEGATIVO",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "13": {
+      "pseint": {
+        "archivo": "pseint/cap03_selectiva_simple_doble/problema_013.psc",
+        "comando": "pseint problema_013.psc --nouser --noinput ...",
+        "corrida": "Caracter: > u\n\nResultado: ES VOCAL",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap03_selectiva_simple_doble/Problema013.java",
+        "comando": "javac Problema013.java && java Problema013",
+        "corrida": "Caracter: u\n\nResultado: ES VOCAL",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap03_selectiva_simple_doble/Problema013.cs",
+        "comando": "csc Problema013.cs && Problema013.exe",
+        "corrida": "Caracter: u\n\nResultado: ES VOCAL",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap03_selectiva_simple_doble/problema_013.py",
+        "comando": "python problema_013.py",
+        "corrida": "Caracter: u\n\nResultado: ES VOCAL",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap03_selectiva_simple_doble/problema_013.rs",
+        "comando": "rustc problema_013.rs && problema_013.exe",
+        "corrida": "Caracter: u\n\nResultado: ES VOCAL",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "14": {
+      "pseint": {
+        "archivo": "pseint/cap03_selectiva_simple_doble/problema_014.psc",
+        "comando": "pseint problema_014.psc --nouser --noinput ...",
+        "corrida": "Numero: > 15\n\nResultado: SI ES MULTIPLO DE 3 Y 5",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap03_selectiva_simple_doble/Problema014.java",
+        "comando": "javac Problema014.java && java Problema014",
+        "corrida": "Numero: 15\n\nResultado: SI ES MULTIPLO DE 3 Y 5",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap03_selectiva_simple_doble/Problema014.cs",
+        "comando": "csc Problema014.cs && Problema014.exe",
+        "corrida": "Numero: 15\n\nResultado: SI ES MULTIPLO DE 3 Y 5",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap03_selectiva_simple_doble/problema_014.py",
+        "comando": "python problema_014.py",
+        "corrida": "Numero: 15\n\nResultado: SI ES MULTIPLO DE 3 Y 5",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap03_selectiva_simple_doble/problema_014.rs",
+        "comando": "rustc problema_014.rs && problema_014.exe",
+        "corrida": "Numero: 15\n\nResultado: SI ES MULTIPLO DE 3 Y 5",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "15": {
+      "pseint": {
+        "archivo": "pseint/cap03_selectiva_simple_doble/problema_015.psc",
+        "comando": "pseint problema_015.psc --nouser --noinput ...",
+        "corrida": "Numero: > 9\n\nResultado: IMPAR",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap03_selectiva_simple_doble/Problema015.java",
+        "comando": "javac Problema015.java && java Problema015",
+        "corrida": "Numero: 9\n\nResultado: IMPAR",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap03_selectiva_simple_doble/Problema015.cs",
+        "comando": "csc Problema015.cs && Problema015.exe",
+        "corrida": "Numero: 9\n\nResultado: IMPAR",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap03_selectiva_simple_doble/problema_015.py",
+        "comando": "python problema_015.py",
+        "corrida": "Numero: 9\n\nResultado: IMPAR",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap03_selectiva_simple_doble/problema_015.rs",
+        "comando": "rustc problema_015.rs && problema_015.exe",
+        "corrida": "Numero: 9\n\nResultado: IMPAR",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "16": {
+      "pseint": {
+        "archivo": "pseint/cap03_selectiva_simple_doble/problema_016.psc",
+        "comando": "pseint problema_016.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 22\nNumero 2: > 5\nNumero 3: > 45\n\nMayor: 45",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap03_selectiva_simple_doble/Problema016.java",
+        "comando": "javac Problema016.java && java Problema016",
+        "corrida": "Numero 1: 22\nNumero 2: 5\nNumero 3: 45\n\nMayor: 45",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap03_selectiva_simple_doble/Problema016.cs",
+        "comando": "csc Problema016.cs && Problema016.exe",
+        "corrida": "Numero 1: 22\nNumero 2: 5\nNumero 3: 45\n\nMayor: 45",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap03_selectiva_simple_doble/problema_016.py",
+        "comando": "python problema_016.py",
+        "corrida": "Numero 1: 22\nNumero 2: 5\nNumero 3: 45\n\nMayor: 45",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap03_selectiva_simple_doble/problema_016.rs",
+        "comando": "rustc problema_016.rs && problema_016.exe",
+        "corrida": "Numero 1: 22\nNumero 2: 5\nNumero 3: 45\n\nMayor: 45",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "17": {
+      "pseint": {
+        "archivo": "pseint/cap03_selectiva_simple_doble/problema_017.psc",
+        "comando": "pseint problema_017.psc --nouser --noinput ...",
+        "corrida": "Numero: > 7\n\nResultado: 14",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap03_selectiva_simple_doble/Problema017.java",
+        "comando": "javac Problema017.java && java Problema017",
+        "corrida": "Numero: 7\n\nResultado: 14",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap03_selectiva_simple_doble/Problema017.cs",
+        "comando": "csc Problema017.cs && Problema017.exe",
+        "corrida": "Numero: 7\n\nResultado: 14",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap03_selectiva_simple_doble/problema_017.py",
+        "comando": "python problema_017.py",
+        "corrida": "Numero: 7\n\nResultado: 14",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap03_selectiva_simple_doble/problema_017.rs",
+        "comando": "rustc problema_017.rs && problema_017.exe",
+        "corrida": "Numero: 7\n\nResultado: 14",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "18": {
+      "pseint": {
+        "archivo": "pseint/cap03_selectiva_simple_doble/problema_018.psc",
+        "comando": "pseint problema_018.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 5\nNumero 2: > 22\nNumero 3: > 111\n\nMayor: 111\nIntermedio: 22\nMenor: 5",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap03_selectiva_simple_doble/Problema018.java",
+        "comando": "javac Problema018.java && java Problema018",
+        "corrida": "Numero 1: 5\nNumero 2: 22\nNumero 3: 111\n\nMayor: 111\nIntermedio: 22\nMenor: 5",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap03_selectiva_simple_doble/Problema018.cs",
+        "comando": "csc Problema018.cs && Problema018.exe",
+        "corrida": "Numero 1: 5\nNumero 2: 22\nNumero 3: 111\n\nMayor: 111\nIntermedio: 22\nMenor: 5",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap03_selectiva_simple_doble/problema_018.py",
+        "comando": "python problema_018.py",
+        "corrida": "Numero 1: 5\nNumero 2: 22\nNumero 3: 111\n\nMayor: 111\nIntermedio: 22\nMenor: 5",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap03_selectiva_simple_doble/problema_018.rs",
+        "comando": "rustc problema_018.rs && problema_018.exe",
+        "corrida": "Numero 1: 5\nNumero 2: 22\nNumero 3: 111\n\nMayor: 111\nIntermedio: 22\nMenor: 5",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "19": {
+      "pseint": {
+        "archivo": "pseint/cap03_selectiva_simple_doble/problema_019.psc",
+        "comando": "pseint problema_019.psc --nouser --noinput ...",
+        "corrida": "Consumo: > 1000\n\nMonto descuento: 200\nImpuesto IGV: 152\nImporte a pagar: 952",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap03_selectiva_simple_doble/Problema019.java",
+        "comando": "javac Problema019.java && java Problema019",
+        "corrida": "Consumo: 1000\n\nMonto descuento: 200.0\nImpuesto IGV: 152.0\nImporte a pagar: 952.0",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap03_selectiva_simple_doble/Problema019.cs",
+        "comando": "csc Problema019.cs && Problema019.exe",
+        "corrida": "Consumo: 1000\n\nMonto descuento: 200\nImpuesto IGV: 152\nImporte a pagar: 952",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap03_selectiva_simple_doble/problema_019.py",
+        "comando": "python problema_019.py",
+        "corrida": "Consumo: 1000\n\nMonto descuento: 200.0\nImpuesto IGV: 152.0\nImporte a pagar: 952.0",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap03_selectiva_simple_doble/problema_019.rs",
+        "comando": "rustc problema_019.rs && problema_019.exe",
+        "corrida": "Consumo: 1000\n\nMonto descuento: 200\nImpuesto IGV: 152\nImporte a pagar: 952",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "20": {
+      "pseint": {
+        "archivo": "pseint/cap03_selectiva_simple_doble/problema_020.psc",
+        "comando": "pseint problema_020.psc --nouser --noinput ...",
+        "corrida": "Consumo: > 1000\n\nMonto descuento: 300\nImpuesto IGV: 133\nImporte a pagar: 833",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap03_selectiva_simple_doble/Problema020.java",
+        "comando": "javac Problema020.java && java Problema020",
+        "corrida": "Consumo: 1000\n\nMonto descuento: 300.0\nImpuesto IGV: 133.0\nImporte a pagar: 833.0",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap03_selectiva_simple_doble/Problema020.cs",
+        "comando": "csc Problema020.cs && Problema020.exe",
+        "corrida": "Consumo: 1000\n\nMonto descuento: 300\nImpuesto IGV: 133\nImporte a pagar: 833",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap03_selectiva_simple_doble/problema_020.py",
+        "comando": "python problema_020.py",
+        "corrida": "Consumo: 1000\n\nMonto descuento: 300.0\nImpuesto IGV: 133.0\nImporte a pagar: 833.0",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap03_selectiva_simple_doble/problema_020.rs",
+        "comando": "rustc problema_020.rs && problema_020.exe",
+        "corrida": "Consumo: 1000\n\nMonto descuento: 300\nImpuesto IGV: 133\nImporte a pagar: 833",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "21": {
+      "pseint": {
+        "archivo": "pseint/cap03_selectiva_simple_doble/problema_021.psc",
+        "comando": "pseint problema_021.psc --nouser --noinput ...",
+        "corrida": "Temperatura: > 28\n\nClima: CALOR",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap03_selectiva_simple_doble/Problema021.java",
+        "comando": "javac Problema021.java && java Problema021",
+        "corrida": "Temperatura: 28\n\nClima: CALOR",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap03_selectiva_simple_doble/Problema021.cs",
+        "comando": "csc Problema021.cs && Problema021.exe",
+        "corrida": "Temperatura: 28\n\nClima: CALOR",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap03_selectiva_simple_doble/problema_021.py",
+        "comando": "python problema_021.py",
+        "corrida": "Temperatura: 28\n\nClima: CALOR",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap03_selectiva_simple_doble/problema_021.rs",
+        "comando": "rustc problema_021.rs && problema_021.exe",
+        "corrida": "Temperatura: 28\n\nClima: CALOR",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "22": {
+      "pseint": {
+        "archivo": "pseint/cap03_selectiva_simple_doble/problema_022.psc",
+        "comando": "pseint problema_022.psc --nouser --noinput ...",
+        "corrida": "Monto de compra: > 100\nTipo de cliente: > A\nForma de pago: > C\n\nDESCUENTO 20%: 20\nTotal a pagar: 80",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap03_selectiva_simple_doble/Problema022.java",
+        "comando": "javac Problema022.java && java Problema022",
+        "corrida": "Monto de compra: 100\nTipo de cliente: A\nForma de pago: C\n\nDESCUENTO 20%: 20.0\nTotal a pagar: 80.0",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap03_selectiva_simple_doble/Problema022.cs",
+        "comando": "csc Problema022.cs && Problema022.exe",
+        "corrida": "Monto de compra: 100\nTipo de cliente: A\nForma de pago: C\n\nDESCUENTO 20%: 20\nTotal a pagar: 80",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap03_selectiva_simple_doble/problema_022.py",
+        "comando": "python problema_022.py",
+        "corrida": "Monto de compra: 100\nTipo de cliente: A\nForma de pago: C\n\nDESCUENTO 20%: 20.0\nTotal a pagar: 80.0",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap03_selectiva_simple_doble/problema_022.rs",
+        "comando": "rustc problema_022.rs && problema_022.exe",
+        "corrida": "Monto de compra: 100\nTipo de cliente: A\nForma de pago: C\n\nDESCUENTO 20%: 20\nTotal a pagar: 80",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "23": {
+      "pseint": {
+        "archivo": "pseint/cap03_selectiva_simple_doble/problema_023.psc",
+        "comando": "pseint problema_023.psc --nouser --noinput ...",
+        "corrida": "a: > -5\nb: > 15\n\nx: 3",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap03_selectiva_simple_doble/Problema023.java",
+        "comando": "javac Problema023.java && java Problema023",
+        "corrida": "a: -5\nb: 15\n\nx: 3.0",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap03_selectiva_simple_doble/Problema023.cs",
+        "comando": "csc Problema023.cs && Problema023.exe",
+        "corrida": "a: -5\nb: 15\n\nx: 3",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap03_selectiva_simple_doble/problema_023.py",
+        "comando": "python problema_023.py",
+        "corrida": "a: -5\nb: 15\n\nx: 3.0",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap03_selectiva_simple_doble/problema_023.rs",
+        "comando": "rustc problema_023.rs && problema_023.exe",
+        "corrida": "a: -5\nb: 15\n\nx: 3",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "24": {
+      "pseint": {
+        "archivo": "pseint/cap03_selectiva_simple_doble/problema_024.psc",
+        "comando": "pseint problema_024.psc --nouser --noinput ...",
+        "corrida": "a: > 1\nb: > -15\nc: > 44\n\nx1: 11\nx2: 4",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap03_selectiva_simple_doble/Problema024.java",
+        "comando": "javac Problema024.java && java Problema024",
+        "corrida": "a: 1\nb: -15\nc: 44\n\nx1: 11.0\nx2: 4.0",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap03_selectiva_simple_doble/Problema024.cs",
+        "comando": "csc Problema024.cs && Problema024.exe",
+        "corrida": "a: 1\nb: -15\nc: 44\n\nx1: 11\nx2: 4",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap03_selectiva_simple_doble/problema_024.py",
+        "comando": "python problema_024.py",
+        "corrida": "a: 1\nb: -15\nc: 44\n\nx1: 11.0\nx2: 4.0",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap03_selectiva_simple_doble/problema_024.rs",
+        "comando": "rustc problema_024.rs && problema_024.exe",
+        "corrida": "a: 1\nb: -15\nc: 44\n\nx1: 11\nx2: 4",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "25": {
+      "pseint": {
+        "archivo": "pseint/cap03_selectiva_simple_doble/problema_025.psc",
+        "comando": "pseint problema_025.psc --nouser --noinput ...",
+        "corrida": "Hora: > 3\nMinuto: > 59\nSegundo: > 59\n\nHora: 4\nMinuto: 0\nSegundo: 0",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap03_selectiva_simple_doble/Problema025.java",
+        "comando": "javac Problema025.java && java Problema025",
+        "corrida": "Hora: 3\nMinuto: 59\nSegundo: 59\n\nHora: 4\nMinuto: 0\nSegundo: 0",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap03_selectiva_simple_doble/Problema025.cs",
+        "comando": "csc Problema025.cs && Problema025.exe",
+        "corrida": "Hora: 3\nMinuto: 59\nSegundo: 59\n\nHora: 4\nMinuto: 0\nSegundo: 0",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap03_selectiva_simple_doble/problema_025.py",
+        "comando": "python problema_025.py",
+        "corrida": "Hora: 3\nMinuto: 59\nSegundo: 59\n\nHora: 4\nMinuto: 0\nSegundo: 0",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap03_selectiva_simple_doble/problema_025.rs",
+        "comando": "rustc problema_025.rs && problema_025.exe",
+        "corrida": "Hora: 3\nMinuto: 59\nSegundo: 59\n\nHora: 4\nMinuto: 0\nSegundo: 0",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "26": {
+      "pseint": {
+        "archivo": "pseint/cap04_selectiva_multiple/problema_026.psc",
+        "comando": "pseint problema_026.psc --nouser --noinput ...",
+        "corrida": "Numero: > 3\n\nEstacion: INVIERNO",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap04_selectiva_multiple/Problema026.java",
+        "comando": "javac Problema026.java && java Problema026",
+        "corrida": "Numero: 3\n\nEstacion: INVIERNO",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap04_selectiva_multiple/Problema026.cs",
+        "comando": "csc Problema026.cs && Problema026.exe",
+        "corrida": "Numero: 3\n\nEstacion: INVIERNO",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap04_selectiva_multiple/problema_026.py",
+        "comando": "python problema_026.py",
+        "corrida": "Numero: 3\n\nEstacion: INVIERNO",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap04_selectiva_multiple/problema_026.rs",
+        "comando": "rustc problema_026.rs && problema_026.exe",
+        "corrida": "Numero: 3\n\nEstacion: INVIERNO",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "27": {
+      "pseint": {
+        "archivo": "pseint/cap04_selectiva_multiple/problema_027.psc",
+        "comando": "pseint problema_027.psc --nouser --noinput ...",
+        "corrida": "Numero: > 9\n\nLetra: NUEVE",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap04_selectiva_multiple/Problema027.java",
+        "comando": "javac Problema027.java && java Problema027",
+        "corrida": "Numero: 9\n\nLetra: NUEVE",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap04_selectiva_multiple/Problema027.cs",
+        "comando": "csc Problema027.cs && Problema027.exe",
+        "corrida": "Numero: 9\n\nLetra: NUEVE",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap04_selectiva_multiple/problema_027.py",
+        "comando": "python problema_027.py",
+        "corrida": "Numero: 9\n\nLetra: NUEVE",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap04_selectiva_multiple/problema_027.rs",
+        "comando": "rustc problema_027.rs && problema_027.exe",
+        "corrida": "Numero: 9\n\nLetra: NUEVE",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "28": {
+      "pseint": {
+        "archivo": "pseint/cap04_selectiva_multiple/problema_028.psc",
+        "comando": "pseint problema_028.psc --nouser --noinput ...",
+        "corrida": "Operacion: > /\nNumero 1: > 15\nNumero 2: > 3\n\nResultado: 5",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap04_selectiva_multiple/Problema028.java",
+        "comando": "javac Problema028.java && java Problema028",
+        "corrida": "Operacion: /\nNumero 1: 15\nNumero 2: 3\n\nResultado: 5",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap04_selectiva_multiple/Problema028.cs",
+        "comando": "csc Problema028.cs && Problema028.exe",
+        "corrida": "Operacion: /\nNumero 1: 15\nNumero 2: 3\n\nResultado: 5",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap04_selectiva_multiple/problema_028.py",
+        "comando": "python problema_028.py",
+        "corrida": "Operacion: /\nNumero 1: 15\nNumero 2: 3\n\nResultado: 5",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap04_selectiva_multiple/problema_028.rs",
+        "comando": "rustc problema_028.rs && problema_028.exe",
+        "corrida": "Operacion: /\nNumero 1: 15\nNumero 2: 3\n\nResultado: 5",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "29": {
+      "pseint": {
+        "archivo": "pseint/cap04_selectiva_multiple/problema_029.psc",
+        "comando": "pseint problema_029.psc --nouser --noinput ...",
+        "corrida": "Letra: > E\n\nResultado: ES VOCAL",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap04_selectiva_multiple/Problema029.java",
+        "comando": "javac Problema029.java && java Problema029",
+        "corrida": "Letra: E\n\nResultado: ES VOCAL",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap04_selectiva_multiple/Problema029.cs",
+        "comando": "csc Problema029.cs && Problema029.exe",
+        "corrida": "Letra: E\n\nResultado: ES VOCAL",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap04_selectiva_multiple/problema_029.py",
+        "comando": "python problema_029.py",
+        "corrida": "Letra: E\n\nResultado: ES VOCAL",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap04_selectiva_multiple/problema_029.rs",
+        "comando": "rustc problema_029.rs && problema_029.exe",
+        "corrida": "Letra: E\n\nResultado: ES VOCAL",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "30": {
+      "pseint": {
+        "archivo": "pseint/cap04_selectiva_multiple/problema_030.psc",
+        "comando": "pseint problema_030.psc --nouser --noinput ...",
+        "corrida": "Mes: > 8\n\nEstacion: INVIERNO",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap04_selectiva_multiple/Problema030.java",
+        "comando": "javac Problema030.java && java Problema030",
+        "corrida": "Mes: 8\n\nEstacion: INVIERNO",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap04_selectiva_multiple/Problema030.cs",
+        "comando": "csc Problema030.cs && Problema030.exe",
+        "corrida": "Mes: 8\n\nEstacion: INVIERNO",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap04_selectiva_multiple/problema_030.py",
+        "comando": "python problema_030.py",
+        "corrida": "Mes: 8\n\nEstacion: INVIERNO",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap04_selectiva_multiple/problema_030.rs",
+        "comando": "rustc problema_030.rs && problema_030.exe",
+        "corrida": "Mes: 8\n\nEstacion: INVIERNO",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "31": {
+      "pseint": {
+        "archivo": "pseint/cap04_selectiva_multiple/problema_031.psc",
+        "comando": "pseint problema_031.psc --nouser --noinput ...",
+        "corrida": "Promedio: > 13\n\nCategoria: REGULAR",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap04_selectiva_multiple/Problema031.java",
+        "comando": "javac Problema031.java && java Problema031",
+        "corrida": "Promedio: 13\n\nCategoria: REGULAR",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap04_selectiva_multiple/Problema031.cs",
+        "comando": "csc Problema031.cs && Problema031.exe",
+        "corrida": "Promedio: 13\n\nCategoria: REGULAR",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap04_selectiva_multiple/problema_031.py",
+        "comando": "python problema_031.py",
+        "corrida": "Promedio: 13\n\nCategoria: REGULAR",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap04_selectiva_multiple/problema_031.rs",
+        "comando": "rustc problema_031.rs && problema_031.exe",
+        "corrida": "Promedio: 13\n\nCategoria: REGULAR",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "32": {
+      "pseint": {
+        "archivo": "pseint/cap04_selectiva_multiple/problema_032.psc",
+        "comando": "pseint problema_032.psc --nouser --noinput ...",
+        "corrida": "Dia: > 15\nMes: > 10\n\nEstacion: PRIMAVERA",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap04_selectiva_multiple/Problema032.java",
+        "comando": "javac Problema032.java && java Problema032",
+        "corrida": "Dia: 15\nMes: 10\n\nEstacion: PRIMAVERA",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap04_selectiva_multiple/Problema032.cs",
+        "comando": "csc Problema032.cs && Problema032.exe",
+        "corrida": "Dia: 15\nMes: 10\n\nEstacion: PRIMAVERA",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap04_selectiva_multiple/problema_032.py",
+        "comando": "python problema_032.py",
+        "corrida": "Dia: 15\nMes: 10\n\nEstacion: PRIMAVERA",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap04_selectiva_multiple/problema_032.rs",
+        "comando": "rustc problema_032.rs && problema_032.exe",
+        "corrida": "Dia: 15\nMes: 10\n\nEstacion: PRIMAVERA",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "33": {
+      "pseint": {
+        "archivo": "pseint/cap04_selectiva_multiple/problema_033.psc",
+        "comando": "pseint problema_033.psc --nouser --noinput ...",
+        "corrida": "Puntaje: > 120\n\nFacultad: SISTEMAS",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap04_selectiva_multiple/Problema033.java",
+        "comando": "javac Problema033.java && java Problema033",
+        "corrida": "Puntaje: 120\n\nFacultad: SISTEMAS",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap04_selectiva_multiple/Problema033.cs",
+        "comando": "csc Problema033.cs && Problema033.exe",
+        "corrida": "Puntaje: 120\n\nFacultad: SISTEMAS",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap04_selectiva_multiple/problema_033.py",
+        "comando": "python problema_033.py",
+        "corrida": "Puntaje: 120\n\nFacultad: SISTEMAS",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap04_selectiva_multiple/problema_033.rs",
+        "comando": "rustc problema_033.rs && problema_033.exe",
+        "corrida": "Puntaje: 120\n\nFacultad: SISTEMAS",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "34": {
+      "pseint": {
+        "archivo": "pseint/cap04_selectiva_multiple/problema_034.psc",
+        "comando": "pseint problema_034.psc --nouser --noinput ...",
+        "corrida": "Colegio: > P\nNivel: > B\n\nMonto a pagar: 300",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap04_selectiva_multiple/Problema034.java",
+        "comando": "javac Problema034.java && java Problema034",
+        "corrida": "Colegio: P\nNivel: B\n\nMonto a pagar: 300",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap04_selectiva_multiple/Problema034.cs",
+        "comando": "csc Problema034.cs && Problema034.exe",
+        "corrida": "Colegio: P\nNivel: B\n\nMonto a pagar: 300",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap04_selectiva_multiple/problema_034.py",
+        "comando": "python problema_034.py",
+        "corrida": "Colegio: P\nNivel: B\n\nMonto a pagar: 300",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap04_selectiva_multiple/problema_034.rs",
+        "comando": "rustc problema_034.rs && problema_034.exe",
+        "corrida": "Colegio: P\nNivel: B\n\nMonto a pagar: 300",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "35": {
+      "pseint": {
+        "archivo": "pseint/cap04_selectiva_multiple/problema_035.psc",
+        "comando": "pseint problema_035.psc --nouser --noinput ...",
+        "corrida": "Mes: > 2\nAnio: > 2008\n\nMes: FEBRERO\nDias: 29",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap04_selectiva_multiple/Problema035.java",
+        "comando": "javac Problema035.java && java Problema035",
+        "corrida": "Mes: 2\nAnio: 2008\n\nMes: FEBRERO\nDias: 29",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap04_selectiva_multiple/Problema035.cs",
+        "comando": "csc Problema035.cs && Problema035.exe",
+        "corrida": "Mes: 2\nAnio: 2008\n\nMes: FEBRERO\nDias: 29",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap04_selectiva_multiple/problema_035.py",
+        "comando": "python problema_035.py",
+        "corrida": "Mes: 2\nAnio: 2008\n\nMes: FEBRERO\nDias: 29",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap04_selectiva_multiple/problema_035.rs",
+        "comando": "rustc problema_035.rs && problema_035.exe",
+        "corrida": "Mes: 2\nAnio: 2008\n\nMes: FEBRERO\nDias: 29",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "36": {
+      "pseint": {
+        "archivo": "pseint/cap04_selectiva_multiple/problema_036.psc",
+        "comando": "pseint problema_036.psc --nouser --noinput ...",
+        "corrida": "Calidad: > 2\nProducto: > 3\n\nPrecio: 3500",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap04_selectiva_multiple/Problema036.java",
+        "comando": "javac Problema036.java && java Problema036",
+        "corrida": "Calidad: 2\nProducto: 3\n\nPrecio: 3500",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap04_selectiva_multiple/Problema036.cs",
+        "comando": "csc Problema036.cs && Problema036.exe",
+        "corrida": "Calidad: 2\nProducto: 3\n\nPrecio: 3500",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap04_selectiva_multiple/problema_036.py",
+        "comando": "python problema_036.py",
+        "corrida": "Calidad: 2\nProducto: 3\n\nPrecio: 3500",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap04_selectiva_multiple/problema_036.rs",
+        "comando": "rustc problema_036.rs && problema_036.exe",
+        "corrida": "Calidad: 2\nProducto: 3\n\nPrecio: 3500",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "37": {
+      "pseint": {
+        "archivo": "pseint/cap04_selectiva_multiple/problema_037.psc",
+        "comando": "pseint problema_037.psc --nouser --noinput ...",
+        "corrida": "Dado 1: > 3\nDado 2: > 6\nDado 3: > 6\n\nPremio: PLATA",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap04_selectiva_multiple/Problema037.java",
+        "comando": "javac Problema037.java && java Problema037",
+        "corrida": "Dado 1: 3\nDado 2: 6\nDado 3: 6\n\nPremio: PLATA",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap04_selectiva_multiple/Problema037.cs",
+        "comando": "csc Problema037.cs && Problema037.exe",
+        "corrida": "Dado 1: 3\nDado 2: 6\nDado 3: 6\n\nPremio: PLATA",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap04_selectiva_multiple/problema_037.py",
+        "comando": "python problema_037.py",
+        "corrida": "Dado 1: 3\nDado 2: 6\nDado 3: 6\n\nPremio: PLATA",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap04_selectiva_multiple/problema_037.rs",
+        "comando": "rustc problema_037.rs && problema_037.exe",
+        "corrida": "Dado 1: 3\nDado 2: 6\nDado 3: 6\n\nPremio: PLATA",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "38": {
+      "pseint": {
+        "archivo": "pseint/cap04_selectiva_multiple/problema_038.psc",
+        "comando": "pseint problema_038.psc --nouser --noinput ...",
+        "corrida": "Dia: > 29\nMes: > 2\nAnio: > 2008\n\nRespuesta: CORRECTO",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap04_selectiva_multiple/Problema038.java",
+        "comando": "javac Problema038.java && java Problema038",
+        "corrida": "Dia: 29\nMes: 2\nAnio: 2008\n\nRespuesta: CORRECTO",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap04_selectiva_multiple/Problema038.cs",
+        "comando": "csc Problema038.cs && Problema038.exe",
+        "corrida": "Dia: 29\nMes: 2\nAnio: 2008\n\nRespuesta: CORRECTO",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap04_selectiva_multiple/problema_038.py",
+        "comando": "python problema_038.py",
+        "corrida": "Dia: 29\nMes: 2\nAnio: 2008\n\nRespuesta: CORRECTO",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap04_selectiva_multiple/problema_038.rs",
+        "comando": "rustc problema_038.rs && problema_038.exe",
+        "corrida": "Dia: 29\nMes: 2\nAnio: 2008\n\nRespuesta: CORRECTO",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "39": {
+      "pseint": {
+        "archivo": "pseint/cap04_selectiva_multiple/problema_039.psc",
+        "comando": "pseint problema_039.psc --nouser --noinput ...",
+        "corrida": "Dia: > 31\nMes: > 12\nAnio: > 2008\n\nDia: 1\nMes: 1\nAnio: 2009",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap04_selectiva_multiple/Problema039.java",
+        "comando": "javac Problema039.java && java Problema039",
+        "corrida": "Dia: 31\nMes: 12\nAnio: 2008\n\nDia: 1\nMes: 1\nAnio: 2009",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap04_selectiva_multiple/Problema039.cs",
+        "comando": "csc Problema039.cs && Problema039.exe",
+        "corrida": "Dia: 31\nMes: 12\nAnio: 2008\n\nDia: 1\nMes: 1\nAnio: 2009",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap04_selectiva_multiple/problema_039.py",
+        "comando": "python problema_039.py",
+        "corrida": "Dia: 31\nMes: 12\nAnio: 2008\n\nDia: 1\nMes: 1\nAnio: 2009",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap04_selectiva_multiple/problema_039.rs",
+        "comando": "rustc problema_039.rs && problema_039.exe",
+        "corrida": "Dia: 31\nMes: 12\nAnio: 2008\n\nDia: 1\nMes: 1\nAnio: 2009",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "40": {
+      "pseint": {
+        "archivo": "pseint/cap04_selectiva_multiple/problema_040.psc",
+        "comando": "pseint problema_040.psc --nouser --noinput ...",
+        "corrida": "Numero: > 1150\n\nRomano: MCL",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap04_selectiva_multiple/Problema040.java",
+        "comando": "javac Problema040.java && java Problema040",
+        "corrida": "Numero: 1150\n\nRomano: MCL",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap04_selectiva_multiple/Problema040.cs",
+        "comando": "csc Problema040.cs && Problema040.exe",
+        "corrida": "Numero: 1150\n\nRomano: MCL",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap04_selectiva_multiple/problema_040.py",
+        "comando": "python problema_040.py",
+        "corrida": "Numero: 1150\n\nRomano: MCL",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap04_selectiva_multiple/problema_040.rs",
+        "comando": "rustc problema_040.rs && problema_040.exe",
+        "corrida": "Numero: 1150\n\nRomano: MCL",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "41": {
+      "pseint": {
+        "archivo": "pseint/cap05_repetitiva_mientras/problema_041.psc",
+        "comando": "pseint problema_041.psc --nouser --noinput ...",
+        "corrida": "Numero: > 5\n\nSuma: 15",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap05_repetitiva_mientras/Problema041.java",
+        "comando": "javac Problema041.java && java Problema041",
+        "corrida": "Numero: 5\n\nSuma: 15",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap05_repetitiva_mientras/Problema041.cs",
+        "comando": "csc Problema041.cs && Problema041.exe",
+        "corrida": "Numero: 5\n\nSuma: 15",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap05_repetitiva_mientras/problema_041.py",
+        "comando": "python problema_041.py",
+        "corrida": "Numero: 5\n\nSuma: 15",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap05_repetitiva_mientras/problema_041.rs",
+        "comando": "rustc problema_041.rs && problema_041.exe",
+        "corrida": "Numero: 5\n\nSuma: 15",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "42": {
+      "pseint": {
+        "archivo": "pseint/cap05_repetitiva_mientras/problema_042.psc",
+        "comando": "pseint problema_042.psc --nouser --noinput ...",
+        "corrida": "Num. Inicial: > 5\nNum. Final: > 9\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap05_repetitiva_mientras/Problema042.java",
+        "comando": "javac Problema042.java && java Problema042",
+        "corrida": "Num. Inicial: 5\nNum. Final: 9\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap05_repetitiva_mientras/Problema042.cs",
+        "comando": "csc Problema042.cs && Problema042.exe",
+        "corrida": "Num. Inicial: 5\nNum. Final: 9\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap05_repetitiva_mientras/problema_042.py",
+        "comando": "python problema_042.py",
+        "corrida": "Num. Inicial: 5\nNum. Final: 9\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap05_repetitiva_mientras/problema_042.rs",
+        "comando": "rustc problema_042.rs && problema_042.exe",
+        "corrida": "Num. Inicial: 5\nNum. Final: 9\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "43": {
+      "pseint": {
+        "archivo": "pseint/cap05_repetitiva_mientras/problema_043.psc",
+        "comando": "pseint problema_043.psc --nouser --noinput ...",
+        "corrida": "Num. Inicial: > 3\nNum. Final: > 13\n\nCant. Pares: 5",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap05_repetitiva_mientras/Problema043.java",
+        "comando": "javac Problema043.java && java Problema043",
+        "corrida": "Num. Inicial: 3\nNum. Final: 13\n\nCant. Pares: 5",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap05_repetitiva_mientras/Problema043.cs",
+        "comando": "csc Problema043.cs && Problema043.exe",
+        "corrida": "Num. Inicial: 3\nNum. Final: 13\n\nCant. Pares: 5",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap05_repetitiva_mientras/problema_043.py",
+        "comando": "python problema_043.py",
+        "corrida": "Num. Inicial: 3\nNum. Final: 13\n\nCant. Pares: 5",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap05_repetitiva_mientras/problema_043.rs",
+        "comando": "rustc problema_043.rs && problema_043.exe",
+        "corrida": "Num. Inicial: 3\nNum. Final: 13\n\nCant. Pares: 5",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "44": {
+      "pseint": {
+        "archivo": "pseint/cap05_repetitiva_mientras/problema_044.psc",
+        "comando": "pseint problema_044.psc --nouser --noinput ...",
+        "corrida": "Numero: > 15\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap05_repetitiva_mientras/Problema044.java",
+        "comando": "javac Problema044.java && java Problema044",
+        "corrida": "Numero: 15\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap05_repetitiva_mientras/Problema044.cs",
+        "comando": "csc Problema044.cs && Problema044.exe",
+        "corrida": "Numero: 15\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap05_repetitiva_mientras/problema_044.py",
+        "comando": "python problema_044.py",
+        "corrida": "Numero: 15\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap05_repetitiva_mientras/problema_044.rs",
+        "comando": "rustc problema_044.rs && problema_044.exe",
+        "corrida": "Numero: 15\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "45": {
+      "pseint": {
+        "archivo": "pseint/cap05_repetitiva_mientras/problema_045.psc",
+        "comando": "pseint problema_045.psc --nouser --noinput ...",
+        "corrida": "Numero: > 123456\n\nCant. Digitos: 6",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap05_repetitiva_mientras/Problema045.java",
+        "comando": "javac Problema045.java && java Problema045",
+        "corrida": "Numero: 123456\n\nCant. Digitos: 6",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap05_repetitiva_mientras/Problema045.cs",
+        "comando": "csc Problema045.cs && Problema045.exe",
+        "corrida": "Numero: 123456\n\nCant. Digitos: 6",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap05_repetitiva_mientras/problema_045.py",
+        "comando": "python problema_045.py",
+        "corrida": "Numero: 123456\n\nCant. Digitos: 6",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap05_repetitiva_mientras/problema_045.rs",
+        "comando": "rustc problema_045.rs && problema_045.exe",
+        "corrida": "Numero: 123456\n\nCant. Digitos: 6",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "46": {
+      "pseint": {
+        "archivo": "pseint/cap05_repetitiva_mientras/problema_046.psc",
+        "comando": "pseint problema_046.psc --nouser --noinput ...",
+        "corrida": "Numero: > 123456\n\nCant. Digito pares: 3",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap05_repetitiva_mientras/Problema046.java",
+        "comando": "javac Problema046.java && java Problema046",
+        "corrida": "Numero: 123456\n\nCant. Digito pares: 3",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap05_repetitiva_mientras/Problema046.cs",
+        "comando": "csc Problema046.cs && Problema046.exe",
+        "corrida": "Numero: 123456\n\nCant. Digito pares: 3",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap05_repetitiva_mientras/problema_046.py",
+        "comando": "python problema_046.py",
+        "corrida": "Numero: 123456\n\nCant. Digito pares: 3",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap05_repetitiva_mientras/problema_046.rs",
+        "comando": "rustc problema_046.rs && problema_046.exe",
+        "corrida": "Numero: 123456\n\nCant. Digito pares: 3",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "47": {
+      "pseint": {
+        "archivo": "pseint/cap05_repetitiva_mientras/problema_047.psc",
+        "comando": "pseint problema_047.psc --nouser --noinput ...",
+        "corrida": "Numero: > 1234567\n\nDigito mayor: 7",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap05_repetitiva_mientras/Problema047.java",
+        "comando": "javac Problema047.java && java Problema047",
+        "corrida": "Numero: 1234567\n\nDigito mayor: 7",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap05_repetitiva_mientras/Problema047.cs",
+        "comando": "csc Problema047.cs && Problema047.exe",
+        "corrida": "Numero: 1234567\n\nDigito mayor: 7",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap05_repetitiva_mientras/problema_047.py",
+        "comando": "python problema_047.py",
+        "corrida": "Numero: 1234567\n\nDigito mayor: 7",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap05_repetitiva_mientras/problema_047.rs",
+        "comando": "rustc problema_047.rs && problema_047.exe",
+        "corrida": "Numero: 1234567\n\nDigito mayor: 7",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "48": {
+      "pseint": {
+        "archivo": "pseint/cap05_repetitiva_mientras/problema_048.psc",
+        "comando": "pseint problema_048.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 220\nNumero 2: > 284\n\nResultado: SON AMIGOS",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap05_repetitiva_mientras/Problema048.java",
+        "comando": "javac Problema048.java && java Problema048",
+        "corrida": "Numero 1: 220\nNumero 2: 284\n\nResultado: SON AMIGOS",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap05_repetitiva_mientras/Problema048.cs",
+        "comando": "csc Problema048.cs && Problema048.exe",
+        "corrida": "Numero 1: 220\nNumero 2: 284\n\nResultado: SON AMIGOS",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap05_repetitiva_mientras/problema_048.py",
+        "comando": "python problema_048.py",
+        "corrida": "Numero 1: 220\nNumero 2: 284\n\nResultado: SON AMIGOS",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap05_repetitiva_mientras/problema_048.rs",
+        "comando": "rustc problema_048.rs && problema_048.exe",
+        "corrida": "Numero 1: 220\nNumero 2: 284\n\nResultado: SON AMIGOS",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "49": {
+      "pseint": {
+        "archivo": "pseint/cap05_repetitiva_mientras/problema_049.psc",
+        "comando": "pseint problema_049.psc --nouser --noinput ...",
+        "corrida": "Numero: > 123456\n\nInverso: 654321",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap05_repetitiva_mientras/Problema049.java",
+        "comando": "javac Problema049.java && java Problema049",
+        "corrida": "Numero: 123456\n\nInverso: 654321",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap05_repetitiva_mientras/Problema049.cs",
+        "comando": "csc Problema049.cs && Problema049.exe",
+        "corrida": "Numero: 123456\n\nInverso: 654321",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap05_repetitiva_mientras/problema_049.py",
+        "comando": "python problema_049.py",
+        "corrida": "Numero: 123456\n\nInverso: 654321",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap05_repetitiva_mientras/problema_049.rs",
+        "comando": "rustc problema_049.rs && problema_049.exe",
+        "corrida": "Numero: 123456\n\nInverso: 654321",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "50": {
+      "pseint": {
+        "archivo": "pseint/cap05_repetitiva_mientras/problema_050.psc",
+        "comando": "pseint problema_050.psc --nouser --noinput ...",
+        "corrida": "Numero: > 153\n\nResultado: CUBO PERFECTO",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap05_repetitiva_mientras/Problema050.java",
+        "comando": "javac Problema050.java && java Problema050",
+        "corrida": "Numero: 153\n\nResultado: CUBO PERFECTO",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap05_repetitiva_mientras/Problema050.cs",
+        "comando": "csc Problema050.cs && Problema050.exe",
+        "corrida": "Numero: 153\n\nResultado: CUBO PERFECTO",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap05_repetitiva_mientras/problema_050.py",
+        "comando": "python problema_050.py",
+        "corrida": "Numero: 153\n\nResultado: CUBO PERFECTO",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap05_repetitiva_mientras/problema_050.rs",
+        "comando": "rustc problema_050.rs && problema_050.exe",
+        "corrida": "Numero: 153\n\nResultado: CUBO PERFECTO",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "51": {
+      "pseint": {
+        "archivo": "pseint/cap05_repetitiva_mientras/problema_051.psc",
+        "comando": "pseint problema_051.psc --nouser --noinput ...",
+        "corrida": "Numerador: > 3989\nDenominador: > 1247\n\nCociente: 3\nResiduo: 248",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap05_repetitiva_mientras/Problema051.java",
+        "comando": "javac Problema051.java && java Problema051",
+        "corrida": "Numerador: 3989\nDenominador: 1247\n\nCociente: 3\nResiduo: 248",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap05_repetitiva_mientras/Problema051.cs",
+        "comando": "csc Problema051.cs && Problema051.exe",
+        "corrida": "Numerador: 3989\nDenominador: 1247\n\nCociente: 3\nResiduo: 248",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap05_repetitiva_mientras/problema_051.py",
+        "comando": "python problema_051.py",
+        "corrida": "Numerador: 3989\nDenominador: 1247\n\nCociente: 3\nResiduo: 248",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap05_repetitiva_mientras/problema_051.rs",
+        "comando": "rustc problema_051.rs && problema_051.exe",
+        "corrida": "Numerador: 3989\nDenominador: 1247\n\nCociente: 3\nResiduo: 248",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "52": {
+      "pseint": {
+        "archivo": "pseint/cap05_repetitiva_mientras/problema_052.psc",
+        "comando": "pseint problema_052.psc --nouser --noinput ...",
+        "corrida": "Numero: > 12321\n\nResultado: ES CAPICUA",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap05_repetitiva_mientras/Problema052.java",
+        "comando": "javac Problema052.java && java Problema052",
+        "corrida": "Numero: 12321\n\nResultado: ES CAPICUA",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap05_repetitiva_mientras/Problema052.cs",
+        "comando": "csc Problema052.cs && Problema052.exe",
+        "corrida": "Numero: 12321\n\nResultado: ES CAPICUA",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap05_repetitiva_mientras/problema_052.py",
+        "comando": "python problema_052.py",
+        "corrida": "Numero: 12321\n\nResultado: ES CAPICUA",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap05_repetitiva_mientras/problema_052.rs",
+        "comando": "rustc problema_052.rs && problema_052.exe",
+        "corrida": "Numero: 12321\n\nResultado: ES CAPICUA",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "53": {
+      "pseint": {
+        "archivo": "pseint/cap05_repetitiva_mientras/problema_053.psc",
+        "comando": "pseint problema_053.psc --nouser --noinput ...",
+        "corrida": "Numero: > 7\n\nRespuesta: ES PRIMO",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap05_repetitiva_mientras/Problema053.java",
+        "comando": "javac Problema053.java && java Problema053",
+        "corrida": "Numero: 7\n\nRespuesta: ES PRIMO",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap05_repetitiva_mientras/Problema053.cs",
+        "comando": "csc Problema053.cs && Problema053.exe",
+        "corrida": "Numero: 7\n\nRespuesta: ES PRIMO",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap05_repetitiva_mientras/problema_053.py",
+        "comando": "python problema_053.py",
+        "corrida": "Numero: 7\n\nRespuesta: ES PRIMO",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap05_repetitiva_mientras/problema_053.rs",
+        "comando": "rustc problema_053.rs && problema_053.exe",
+        "corrida": "Numero: 7\n\nRespuesta: ES PRIMO",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "54": {
+      "pseint": {
+        "archivo": "pseint/cap05_repetitiva_mientras/problema_054.psc",
+        "comando": "pseint problema_054.psc --nouser --noinput ...",
+        "corrida": "Numero: > 12345\nBase: > 6\n\nResultado: BASE CORRECTA",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap05_repetitiva_mientras/Problema054.java",
+        "comando": "javac Problema054.java && java Problema054",
+        "corrida": "Numero: 12345\nBase: 6\n\nResultado: BASE CORRECTA",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap05_repetitiva_mientras/Problema054.cs",
+        "comando": "csc Problema054.cs && Problema054.exe",
+        "corrida": "Numero: 12345\nBase: 6\n\nResultado: BASE CORRECTA",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap05_repetitiva_mientras/problema_054.py",
+        "comando": "python problema_054.py",
+        "corrida": "Numero: 12345\nBase: 6\n\nResultado: BASE CORRECTA",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap05_repetitiva_mientras/problema_054.rs",
+        "comando": "rustc problema_054.rs && problema_054.exe",
+        "corrida": "Numero: 12345\nBase: 6\n\nResultado: BASE CORRECTA",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "55": {
+      "pseint": {
+        "archivo": "pseint/cap05_repetitiva_mientras/problema_055.psc",
+        "comando": "pseint problema_055.psc --nouser --noinput ...",
+        "corrida": "Numero Base 10: > 123\nConvertir a base: > 2\n\nResultado: 1111011",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap05_repetitiva_mientras/Problema055.java",
+        "comando": "javac Problema055.java && java Problema055",
+        "corrida": "Numero Base 10: 123\nConvertir a base: 2\n\nResultado: 1111011",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap05_repetitiva_mientras/Problema055.cs",
+        "comando": "csc Problema055.cs && Problema055.exe",
+        "corrida": "Numero Base 10: 123\nConvertir a base: 2\n\nResultado: 1111011",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap05_repetitiva_mientras/problema_055.py",
+        "comando": "python problema_055.py",
+        "corrida": "Numero Base 10: 123\nConvertir a base: 2\n\nResultado: 1111011",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap05_repetitiva_mientras/problema_055.rs",
+        "comando": "rustc problema_055.rs && problema_055.exe",
+        "corrida": "Numero Base 10: 123\nConvertir a base: 2\n\nResultado: 1111011",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "56": {
+      "pseint": {
+        "archivo": "pseint/cap06_repetitiva_para/problema_056.psc",
+        "comando": "pseint problema_056.psc --nouser --noinput ...",
+        "corrida": "Numero: > 5\n\nSuma: 15",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap06_repetitiva_para/Problema056.java",
+        "comando": "javac Problema056.java && java Problema056",
+        "corrida": "Numero: 5\n\nSuma: 15",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap06_repetitiva_para/Problema056.cs",
+        "comando": "csc Problema056.cs && Problema056.exe",
+        "corrida": "Numero: 5\n\nSuma: 15",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap06_repetitiva_para/problema_056.py",
+        "comando": "python problema_056.py",
+        "corrida": "Numero: 5\n\nSuma: 15",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap06_repetitiva_para/problema_056.rs",
+        "comando": "rustc problema_056.rs && problema_056.exe",
+        "corrida": "Numero: 5\n\nSuma: 15",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "57": {
+      "pseint": {
+        "archivo": "pseint/cap06_repetitiva_para/problema_057.psc",
+        "comando": "pseint problema_057.psc --nouser --noinput ...",
+        "corrida": "Num. Inicial: > 5\nNum. Final: > 9\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap06_repetitiva_para/Problema057.java",
+        "comando": "javac Problema057.java && java Problema057",
+        "corrida": "Num. Inicial: 5\nNum. Final: 9\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap06_repetitiva_para/Problema057.cs",
+        "comando": "csc Problema057.cs && Problema057.exe",
+        "corrida": "Num. Inicial: 5\nNum. Final: 9\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap06_repetitiva_para/problema_057.py",
+        "comando": "python problema_057.py",
+        "corrida": "Num. Inicial: 5\nNum. Final: 9\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap06_repetitiva_para/problema_057.rs",
+        "comando": "rustc problema_057.rs && problema_057.exe",
+        "corrida": "Num. Inicial: 5\nNum. Final: 9\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "58": {
+      "pseint": {
+        "archivo": "pseint/cap06_repetitiva_para/problema_058.psc",
+        "comando": "pseint problema_058.psc --nouser --noinput ...",
+        "corrida": "Num. Inicial: > 3\nNum. Final: > 13\n\nCant. Pares: 5",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap06_repetitiva_para/Problema058.java",
+        "comando": "javac Problema058.java && java Problema058",
+        "corrida": "Num. Inicial: 3\nNum. Final: 13\n\nCant. Pares: 5",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap06_repetitiva_para/Problema058.cs",
+        "comando": "csc Problema058.cs && Problema058.exe",
+        "corrida": "Num. Inicial: 3\nNum. Final: 13\n\nCant. Pares: 5",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap06_repetitiva_para/problema_058.py",
+        "comando": "python problema_058.py",
+        "corrida": "Num. Inicial: 3\nNum. Final: 13\n\nCant. Pares: 5",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap06_repetitiva_para/problema_058.rs",
+        "comando": "rustc problema_058.rs && problema_058.exe",
+        "corrida": "Num. Inicial: 3\nNum. Final: 13\n\nCant. Pares: 5",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "59": {
+      "pseint": {
+        "archivo": "pseint/cap06_repetitiva_para/problema_059.psc",
+        "comando": "pseint problema_059.psc --nouser --noinput ...",
+        "corrida": "Numero: > 15\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap06_repetitiva_para/Problema059.java",
+        "comando": "javac Problema059.java && java Problema059",
+        "corrida": "Numero: 15\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap06_repetitiva_para/Problema059.cs",
+        "comando": "csc Problema059.cs && Problema059.exe",
+        "corrida": "Numero: 15\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap06_repetitiva_para/problema_059.py",
+        "comando": "python problema_059.py",
+        "corrida": "Numero: 15\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap06_repetitiva_para/problema_059.rs",
+        "comando": "rustc problema_059.rs && problema_059.exe",
+        "corrida": "Numero: 15\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "60": {
+      "pseint": {
+        "archivo": "pseint/cap06_repetitiva_para/problema_060.psc",
+        "comando": "pseint problema_060.psc --nouser --noinput ...",
+        "corrida": "Numero: > 6\n\nSuma pares: 12\nSuma impares: 9",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap06_repetitiva_para/Problema060.java",
+        "comando": "javac Problema060.java && java Problema060",
+        "corrida": "Numero: 6\n\nSuma pares: 12\nSuma impares: 9",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap06_repetitiva_para/Problema060.cs",
+        "comando": "csc Problema060.cs && Problema060.exe",
+        "corrida": "Numero: 6\n\nSuma pares: 12\nSuma impares: 9",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap06_repetitiva_para/problema_060.py",
+        "comando": "python problema_060.py",
+        "corrida": "Numero: 6\n\nSuma pares: 12\nSuma impares: 9",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap06_repetitiva_para/problema_060.rs",
+        "comando": "rustc problema_060.rs && problema_060.exe",
+        "corrida": "Numero: 6\n\nSuma pares: 12\nSuma impares: 9",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "61": {
+      "pseint": {
+        "archivo": "pseint/cap06_repetitiva_para/problema_061.psc",
+        "comando": "pseint problema_061.psc --nouser --noinput ...",
+        "corrida": "Numero: > 3\n\nCuadrado: 9",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap06_repetitiva_para/Problema061.java",
+        "comando": "javac Problema061.java && java Problema061",
+        "corrida": "Numero: 3\n\nCuadrado: 9",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap06_repetitiva_para/Problema061.cs",
+        "comando": "csc Problema061.cs && Problema061.exe",
+        "corrida": "Numero: 3\n\nCuadrado: 9",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap06_repetitiva_para/problema_061.py",
+        "comando": "python problema_061.py",
+        "corrida": "Numero: 3\n\nCuadrado: 9",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap06_repetitiva_para/problema_061.rs",
+        "comando": "rustc problema_061.rs && problema_061.exe",
+        "corrida": "Numero: 3\n\nCuadrado: 9",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "62": {
+      "pseint": {
+        "archivo": "pseint/cap06_repetitiva_para/problema_062.psc",
+        "comando": "pseint problema_062.psc --nouser --noinput ...",
+        "corrida": "Numero: > 6\n\nResultado: PERFECTO",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap06_repetitiva_para/Problema062.java",
+        "comando": "javac Problema062.java && java Problema062",
+        "corrida": "Numero: 6\n\nResultado: PERFECTO",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap06_repetitiva_para/Problema062.cs",
+        "comando": "csc Problema062.cs && Problema062.exe",
+        "corrida": "Numero: 6\n\nResultado: PERFECTO",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap06_repetitiva_para/problema_062.py",
+        "comando": "python problema_062.py",
+        "corrida": "Numero: 6\n\nResultado: PERFECTO",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap06_repetitiva_para/problema_062.rs",
+        "comando": "rustc problema_062.rs && problema_062.exe",
+        "corrida": "Numero: 6\n\nResultado: PERFECTO",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "63": {
+      "pseint": {
+        "archivo": "pseint/cap06_repetitiva_para/problema_063.psc",
+        "comando": "pseint problema_063.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 220\nNumero 2: > 284\n\nResultado: SON AMIGOS",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap06_repetitiva_para/Problema063.java",
+        "comando": "javac Problema063.java && java Problema063",
+        "corrida": "Numero 1: 220\nNumero 2: 284\n\nResultado: SON AMIGOS",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap06_repetitiva_para/Problema063.cs",
+        "comando": "csc Problema063.cs && Problema063.exe",
+        "corrida": "Numero 1: 220\nNumero 2: 284\n\nResultado: SON AMIGOS",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap06_repetitiva_para/problema_063.py",
+        "comando": "python problema_063.py",
+        "corrida": "Numero 1: 220\nNumero 2: 284\n\nResultado: SON AMIGOS",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap06_repetitiva_para/problema_063.rs",
+        "comando": "rustc problema_063.rs && problema_063.exe",
+        "corrida": "Numero 1: 220\nNumero 2: 284\n\nResultado: SON AMIGOS",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "64": {
+      "pseint": {
+        "archivo": "pseint/cap06_repetitiva_para/problema_064.psc",
+        "comando": "pseint problema_064.psc --nouser --noinput ...",
+        "corrida": "Numero: > 3\n\nSuma: 1.1666666667",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap06_repetitiva_para/Problema064.java",
+        "comando": "javac Problema064.java && java Problema064",
+        "corrida": "Numero: 3\n\nSuma: 1.166667",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap06_repetitiva_para/Problema064.cs",
+        "comando": "csc Problema064.cs && Problema064.exe",
+        "corrida": "Numero: 3\n\nSuma: 1.166667",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap06_repetitiva_para/problema_064.py",
+        "comando": "python problema_064.py",
+        "corrida": "Numero: 3\n\nSuma: 1.166667",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap06_repetitiva_para/problema_064.rs",
+        "comando": "rustc problema_064.rs && problema_064.exe",
+        "corrida": "Numero: 3\n\nSuma: 1.166667",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "65": {
+      "pseint": {
+        "archivo": "pseint/cap06_repetitiva_para/problema_065.psc",
+        "comando": "pseint problema_065.psc --nouser --noinput ...",
+        "corrida": "Num. Inicial: > -8\nNum. Final: > 9\n\nCant. Positivo: 9\nCant. Negativo: 8",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap06_repetitiva_para/Problema065.java",
+        "comando": "javac Problema065.java && java Problema065",
+        "corrida": "Num. Inicial: -8\nNum. Final: 9\n\nCant. Positivo: 9\nCant. Negativo: 8",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap06_repetitiva_para/Problema065.cs",
+        "comando": "csc Problema065.cs && Problema065.exe",
+        "corrida": "Num. Inicial: -8\nNum. Final: 9\n\nCant. Positivo: 9\nCant. Negativo: 8",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap06_repetitiva_para/problema_065.py",
+        "comando": "python problema_065.py",
+        "corrida": "Num. Inicial: -8\nNum. Final: 9\n\nCant. Positivo: 9\nCant. Negativo: 8",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap06_repetitiva_para/problema_065.rs",
+        "comando": "rustc problema_065.rs && problema_065.exe",
+        "corrida": "Num. Inicial: -8\nNum. Final: 9\n\nCant. Positivo: 9\nCant. Negativo: 8",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "66": {
+      "pseint": {
+        "archivo": "pseint/cap06_repetitiva_para/problema_066.psc",
+        "comando": "pseint problema_066.psc --nouser --noinput ...",
+        "corrida": "Num. Inicial: > 2\nNum. Final: > 15\nNum. Multiplo: > 3\n\nCantidad: 5",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap06_repetitiva_para/Problema066.java",
+        "comando": "javac Problema066.java && java Problema066",
+        "corrida": "Num. Inicial: 2\nNum. Final: 15\nNum. Multiplo: 3\n\nCantidad: 5",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap06_repetitiva_para/Problema066.cs",
+        "comando": "csc Problema066.cs && Problema066.exe",
+        "corrida": "Num. Inicial: 2\nNum. Final: 15\nNum. Multiplo: 3\n\nCantidad: 5",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap06_repetitiva_para/problema_066.py",
+        "comando": "python problema_066.py",
+        "corrida": "Num. Inicial: 2\nNum. Final: 15\nNum. Multiplo: 3\n\nCantidad: 5",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap06_repetitiva_para/problema_066.rs",
+        "comando": "rustc problema_066.rs && problema_066.exe",
+        "corrida": "Num. Inicial: 2\nNum. Final: 15\nNum. Multiplo: 3\n\nCantidad: 5",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "67": {
+      "pseint": {
+        "archivo": "pseint/cap06_repetitiva_para/problema_067.psc",
+        "comando": "pseint problema_067.psc --nouser --noinput ...",
+        "corrida": "Numero: > 3\n\nFactorial: 6",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap06_repetitiva_para/Problema067.java",
+        "comando": "javac Problema067.java && java Problema067",
+        "corrida": "Numero: 3\n\nFactorial: 6",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap06_repetitiva_para/Problema067.cs",
+        "comando": "csc Problema067.cs && Problema067.exe",
+        "corrida": "Numero: 3\n\nFactorial: 6",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap06_repetitiva_para/problema_067.py",
+        "comando": "python problema_067.py",
+        "corrida": "Numero: 3\n\nFactorial: 6",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap06_repetitiva_para/problema_067.rs",
+        "comando": "rustc problema_067.rs && problema_067.exe",
+        "corrida": "Numero: 3\n\nFactorial: 6",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "68": {
+      "pseint": {
+        "archivo": "pseint/cap06_repetitiva_para/problema_068.psc",
+        "comando": "pseint problema_068.psc --nouser --noinput ...",
+        "corrida": "Numero: > 7\n\nRespuesta: ES PRIMO",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap06_repetitiva_para/Problema068.java",
+        "comando": "javac Problema068.java && java Problema068",
+        "corrida": "Numero: 7\n\nRespuesta: ES PRIMO",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap06_repetitiva_para/Problema068.cs",
+        "comando": "csc Problema068.cs && Problema068.exe",
+        "corrida": "Numero: 7\n\nRespuesta: ES PRIMO",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap06_repetitiva_para/problema_068.py",
+        "comando": "python problema_068.py",
+        "corrida": "Numero: 7\n\nRespuesta: ES PRIMO",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap06_repetitiva_para/problema_068.rs",
+        "comando": "rustc problema_068.rs && problema_068.exe",
+        "corrida": "Numero: 7\n\nRespuesta: ES PRIMO",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "69": {
+      "pseint": {
+        "archivo": "pseint/cap06_repetitiva_para/problema_069.psc",
+        "comando": "pseint problema_069.psc --nouser --noinput ...",
+        "corrida": "Numero: > 7\n\nCantidad: 4",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap06_repetitiva_para/Problema069.java",
+        "comando": "javac Problema069.java && java Problema069",
+        "corrida": "Numero: 7\n\nCantidad: 4",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap06_repetitiva_para/Problema069.cs",
+        "comando": "csc Problema069.cs && Problema069.exe",
+        "corrida": "Numero: 7\n\nCantidad: 4",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap06_repetitiva_para/problema_069.py",
+        "comando": "python problema_069.py",
+        "corrida": "Numero: 7\n\nCantidad: 4",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap06_repetitiva_para/problema_069.rs",
+        "comando": "rustc problema_069.rs && problema_069.exe",
+        "corrida": "Numero: 7\n\nCantidad: 4",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "70": {
+      "pseint": {
+        "archivo": "pseint/cap06_repetitiva_para/problema_070.psc",
+        "comando": "pseint problema_070.psc --nouser --noinput ...",
+        "corrida": "Numero: > 21\nDivisor: > 3\n\nRespuesta: 18",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap06_repetitiva_para/Problema070.java",
+        "comando": "javac Problema070.java && java Problema070",
+        "corrida": "Numero: 21\nDivisor: 3\n\nRespuesta: 18",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap06_repetitiva_para/Problema070.cs",
+        "comando": "csc Problema070.cs && Problema070.exe",
+        "corrida": "Numero: 21\nDivisor: 3\n\nRespuesta: 18",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap06_repetitiva_para/problema_070.py",
+        "comando": "python problema_070.py",
+        "corrida": "Numero: 21\nDivisor: 3\n\nRespuesta: 18",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap06_repetitiva_para/problema_070.rs",
+        "comando": "rustc problema_070.rs && problema_070.exe",
+        "corrida": "Numero: 21\nDivisor: 3\n\nRespuesta: 18",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "71": {
+      "pseint": {
+        "archivo": "pseint/cap07_arreglos_vectores_matrices/problema_071.psc",
+        "comando": "pseint problema_071.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 2\nNumero 2: > 2\nNumero 3: > 2\nNumero 4: > 2\nNumero 5: > 2\n\nSuma: 10",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap07_arreglos_vectores_matrices/Problema071.java",
+        "comando": "javac Problema071.java && java Problema071",
+        "corrida": "Numero 1: 2\nNumero 2: 2\nNumero 3: 2\nNumero 4: 2\nNumero 5: 2\n\nSuma: 10",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap07_arreglos_vectores_matrices/Problema071.cs",
+        "comando": "csc Problema071.cs && Problema071.exe",
+        "corrida": "Numero 1: 2\nNumero 2: 2\nNumero 3: 2\nNumero 4: 2\nNumero 5: 2\n\nSuma: 10",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap07_arreglos_vectores_matrices/problema_071.py",
+        "comando": "python problema_071.py",
+        "corrida": "Numero 1: 2\nNumero 2: 2\nNumero 3: 2\nNumero 4: 2\nNumero 5: 2\n\nSuma: 10",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap07_arreglos_vectores_matrices/problema_071.rs",
+        "comando": "rustc problema_071.rs && problema_071.exe",
+        "corrida": "Numero 1: 2\nNumero 2: 2\nNumero 3: 2\nNumero 4: 2\nNumero 5: 2\n\nSuma: 10",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "72": {
+      "pseint": {
+        "archivo": "pseint/cap07_arreglos_vectores_matrices/problema_072.psc",
+        "comando": "pseint problema_072.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 5\nNumero 2: > 2\nNumero 3: > 34\nNumero 4: > 55\nNumero 5: > 3\n\nMayor: 55",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap07_arreglos_vectores_matrices/Problema072.java",
+        "comando": "javac Problema072.java && java Problema072",
+        "corrida": "Numero 1: 5\nNumero 2: 2\nNumero 3: 34\nNumero 4: 55\nNumero 5: 3\n\nMayor: 55",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap07_arreglos_vectores_matrices/Problema072.cs",
+        "comando": "csc Problema072.cs && Problema072.exe",
+        "corrida": "Numero 1: 5\nNumero 2: 2\nNumero 3: 34\nNumero 4: 55\nNumero 5: 3\n\nMayor: 55",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap07_arreglos_vectores_matrices/problema_072.py",
+        "comando": "python problema_072.py",
+        "corrida": "Numero 1: 5\nNumero 2: 2\nNumero 3: 34\nNumero 4: 55\nNumero 5: 3\n\nMayor: 55",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap07_arreglos_vectores_matrices/problema_072.rs",
+        "comando": "rustc problema_072.rs && problema_072.exe",
+        "corrida": "Numero 1: 5\nNumero 2: 2\nNumero 3: 34\nNumero 4: 55\nNumero 5: 3\n\nMayor: 55",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "73": {
+      "pseint": {
+        "archivo": "pseint/cap07_arreglos_vectores_matrices/problema_073.psc",
+        "comando": "pseint problema_073.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 3\nNumero 2: > 7\nNumero 3: > 8\nNumero 4: > 6\nNumero 5: > 9\nDivisor: > 3\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap07_arreglos_vectores_matrices/Problema073.java",
+        "comando": "javac Problema073.java && java Problema073",
+        "corrida": "Numero 1: 3\nNumero 2: 7\nNumero 3: 8\nNumero 4: 6\nNumero 5: 9\nDivisor: 3\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap07_arreglos_vectores_matrices/Problema073.cs",
+        "comando": "csc Problema073.cs && Problema073.exe",
+        "corrida": "Numero 1: 3\nNumero 2: 7\nNumero 3: 8\nNumero 4: 6\nNumero 5: 9\nDivisor: 3\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap07_arreglos_vectores_matrices/problema_073.py",
+        "comando": "python problema_073.py",
+        "corrida": "Numero 1: 3\nNumero 2: 7\nNumero 3: 8\nNumero 4: 6\nNumero 5: 9\nDivisor: 3\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap07_arreglos_vectores_matrices/problema_073.rs",
+        "comando": "rustc problema_073.rs && problema_073.exe",
+        "corrida": "Numero 1: 3\nNumero 2: 7\nNumero 3: 8\nNumero 4: 6\nNumero 5: 9\nDivisor: 3\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "74": {
+      "pseint": {
+        "archivo": "pseint/cap07_arreglos_vectores_matrices/problema_074.psc",
+        "comando": "pseint problema_074.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 7\nNumero 2: > 3\nNumero 3: > 6\nNumero 4: > 4\nNumero 5: > 11\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap07_arreglos_vectores_matrices/Problema074.java",
+        "comando": "javac Problema074.java && java Problema074",
+        "corrida": "Numero 1: 7\nNumero 2: 3\nNumero 3: 6\nNumero 4: 4\nNumero 5: 11\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap07_arreglos_vectores_matrices/Problema074.cs",
+        "comando": "csc Problema074.cs && Problema074.exe",
+        "corrida": "Numero 1: 7\nNumero 2: 3\nNumero 3: 6\nNumero 4: 4\nNumero 5: 11\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap07_arreglos_vectores_matrices/problema_074.py",
+        "comando": "python problema_074.py",
+        "corrida": "Numero 1: 7\nNumero 2: 3\nNumero 3: 6\nNumero 4: 4\nNumero 5: 11\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap07_arreglos_vectores_matrices/problema_074.rs",
+        "comando": "rustc problema_074.rs && problema_074.exe",
+        "corrida": "Numero 1: 7\nNumero 2: 3\nNumero 3: 6\nNumero 4: 4\nNumero 5: 11\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "75": {
+      "pseint": {
+        "archivo": "pseint/cap07_arreglos_vectores_matrices/problema_075.psc",
+        "comando": "pseint problema_075.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 4\nNumero 2: > 8\nNumero 3: > 3\nNumero 4: > 2\nNumero 5: > 1\nNumero 6: > 9\nNumero 7: > 7\nNumero a buscar: > 2\n\nRespuesta: EXISTE\nPosicion: 3",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap07_arreglos_vectores_matrices/Problema075.java",
+        "comando": "javac Problema075.java && java Problema075",
+        "corrida": "Numero 1: 4\nNumero 2: 8\nNumero 3: 3\nNumero 4: 2\nNumero 5: 1\nNumero 6: 9\nNumero 7: 7\nNumero a buscar: 2\n\nRespuesta: EXISTE\nPosicion: 3",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap07_arreglos_vectores_matrices/Problema075.cs",
+        "comando": "csc Problema075.cs && Problema075.exe",
+        "corrida": "Numero 1: 4\nNumero 2: 8\nNumero 3: 3\nNumero 4: 2\nNumero 5: 1\nNumero 6: 9\nNumero 7: 7\nNumero a buscar: 2\n\nRespuesta: EXISTE\nPosicion: 3",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap07_arreglos_vectores_matrices/problema_075.py",
+        "comando": "python problema_075.py",
+        "corrida": "Numero 1: 4\nNumero 2: 8\nNumero 3: 3\nNumero 4: 2\nNumero 5: 1\nNumero 6: 9\nNumero 7: 7\nNumero a buscar: 2\n\nRespuesta: EXISTE\nPosicion: 3",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap07_arreglos_vectores_matrices/problema_075.rs",
+        "comando": "rustc problema_075.rs && problema_075.exe",
+        "corrida": "Numero 1: 4\nNumero 2: 8\nNumero 3: 3\nNumero 4: 2\nNumero 5: 1\nNumero 6: 9\nNumero 7: 7\nNumero a buscar: 2\n\nRespuesta: EXISTE\nPosicion: 3",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "76": {
+      "pseint": {
+        "archivo": "pseint/cap07_arreglos_vectores_matrices/problema_076.psc",
+        "comando": "pseint problema_076.psc --nouser --noinput ...",
+        "corrida": "Arreglo A\n==========\nNumero 1: > 3\nNumero 2: > 5\nNumero 3: > 2\nNumero 4: > 1\n\nArreglo B\n==========\nNumero 1: > 5\nNumero 2: > 8\nNumero 3: > 6\nNumero 4: > 3\n\nCantidad: 2",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap07_arreglos_vectores_matrices/Problema076.java",
+        "comando": "javac Problema076.java && java Problema076",
+        "corrida": "Arreglo A\n==========\nNumero 1: 3\nNumero 2: 5\nNumero 3: 2\nNumero 4: 1\n\nArreglo B\n==========\nNumero 1: 5\nNumero 2: 8\nNumero 3: 6\nNumero 4: 3\n\nCantidad: 2",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap07_arreglos_vectores_matrices/Problema076.cs",
+        "comando": "csc Problema076.cs && Problema076.exe",
+        "corrida": "Arreglo A\n==========\nNumero 1: 3\nNumero 2: 5\nNumero 3: 2\nNumero 4: 1\n\nArreglo B\n==========\nNumero 1: 5\nNumero 2: 8\nNumero 3: 6\nNumero 4: 3\n\nCantidad: 2",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap07_arreglos_vectores_matrices/problema_076.py",
+        "comando": "python problema_076.py",
+        "corrida": "Arreglo A\n==========\nNumero 1: 3\nNumero 2: 5\nNumero 3: 2\nNumero 4: 1\n\nArreglo B\n==========\nNumero 1: 5\nNumero 2: 8\nNumero 3: 6\nNumero 4: 3\n\nCantidad: 2",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap07_arreglos_vectores_matrices/problema_076.rs",
+        "comando": "rustc problema_076.rs && problema_076.exe",
+        "corrida": "Arreglo A\n==========\nNumero 1: 3\nNumero 2: 5\nNumero 3: 2\nNumero 4: 1\n\nArreglo B\n==========\nNumero 1: 5\nNumero 2: 8\nNumero 3: 6\nNumero 4: 3\n\nCantidad: 2",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "77": {
+      "pseint": {
+        "archivo": "pseint/cap07_arreglos_vectores_matrices/problema_077.psc",
+        "comando": "pseint problema_077.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 4\nNumero 2: > 1\nNumero 3: > 3\nNumero 4: > 7\n\nOrdenado\nNumero 1: 1\nNumero 2: 3\nNumero 3: 4\nNumero 4: 7",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap07_arreglos_vectores_matrices/Problema077.java",
+        "comando": "javac Problema077.java && java Problema077",
+        "corrida": "Numero 1: 4\nNumero 2: 1\nNumero 3: 3\nNumero 4: 7\n\nOrdenado\nNumero 1: 1\nNumero 2: 3\nNumero 3: 4\nNumero 4: 7",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap07_arreglos_vectores_matrices/Problema077.cs",
+        "comando": "csc Problema077.cs && Problema077.exe",
+        "corrida": "Numero 1: 4\nNumero 2: 1\nNumero 3: 3\nNumero 4: 7\n\nOrdenado\nNumero 1: 1\nNumero 2: 3\nNumero 3: 4\nNumero 4: 7",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap07_arreglos_vectores_matrices/problema_077.py",
+        "comando": "python problema_077.py",
+        "corrida": "Numero 1: 4\nNumero 2: 1\nNumero 3: 3\nNumero 4: 7\n\nOrdenado\nNumero 1: 1\nNumero 2: 3\nNumero 3: 4\nNumero 4: 7",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap07_arreglos_vectores_matrices/problema_077.rs",
+        "comando": "rustc problema_077.rs && problema_077.exe",
+        "corrida": "Numero 1: 4\nNumero 2: 1\nNumero 3: 3\nNumero 4: 7\n\nOrdenado\nNumero 1: 1\nNumero 2: 3\nNumero 3: 4\nNumero 4: 7",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "78": {
+      "pseint": {
+        "archivo": "pseint/cap07_arreglos_vectores_matrices/problema_078.psc",
+        "comando": "pseint problema_078.psc --nouser --noinput ...",
+        "corrida": "Numero (0,0): > 2\nNumero (0,1): > 2\nNumero (1,0): > 2\nNumero (1,1): > 2\nNumero (2,0): > 2\nNumero (2,1): > 2\n\nSuma: 12",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap07_arreglos_vectores_matrices/Problema078.java",
+        "comando": "javac Problema078.java && java Problema078",
+        "corrida": "Numero (0,0): 2\nNumero (0,1): 2\nNumero (1,0): 2\nNumero (1,1): 2\nNumero (2,0): 2\nNumero (2,1): 2\n\nSuma: 12",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap07_arreglos_vectores_matrices/Problema078.cs",
+        "comando": "csc Problema078.cs && Problema078.exe",
+        "corrida": "Numero (0,0): 2\nNumero (0,1): 2\nNumero (1,0): 2\nNumero (1,1): 2\nNumero (2,0): 2\nNumero (2,1): 2\n\nSuma: 12",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap07_arreglos_vectores_matrices/problema_078.py",
+        "comando": "python problema_078.py",
+        "corrida": "Numero (0,0): 2\nNumero (0,1): 2\nNumero (1,0): 2\nNumero (1,1): 2\nNumero (2,0): 2\nNumero (2,1): 2\n\nSuma: 12",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap07_arreglos_vectores_matrices/problema_078.rs",
+        "comando": "rustc problema_078.rs && problema_078.exe",
+        "corrida": "Numero (0,0): 2\nNumero (0,1): 2\nNumero (1,0): 2\nNumero (1,1): 2\nNumero (2,0): 2\nNumero (2,1): 2\n\nSuma: 12",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "79": {
+      "pseint": {
+        "archivo": "pseint/cap07_arreglos_vectores_matrices/problema_079.psc",
+        "comando": "pseint problema_079.psc --nouser --noinput ...",
+        "corrida": "Numero (0,0): > 2\nNumero (0,1): > 3\nNumero (0,2): > 4\nNumero (1,0): > 2\nNumero (1,1): > 3\nNumero (1,2): > 4\nNumero (2,0): > 2\nNumero (2,1): > 3\nNumero (2,2): > 4\nNumero (3,0): > 2\nNumero (3,1): > 3\nNumero (3,2): > 4\n\nSuma Col. 0: 8\nSuma Col. 1: 12\nSuma Col. 2: 16",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap07_arreglos_vectores_matrices/Problema079.java",
+        "comando": "javac Problema079.java && java Problema079",
+        "corrida": "Numero (0,0): 2\nNumero (0,1): 3\nNumero (0,2): 4\nNumero (1,0): 2\nNumero (1,1): 3\nNumero (1,2): 4\nNumero (2,0): 2\nNumero (2,1): 3\nNumero (2,2): 4\nNumero (3,0): 2\nNumero (3,1): 3\nNumero (3,2): 4\n\nSuma Col. 0: 8\nSuma Col. 1: 12\nSuma Col. 2: 16",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap07_arreglos_vectores_matrices/Problema079.cs",
+        "comando": "csc Problema079.cs && Problema079.exe",
+        "corrida": "Numero (0,0): 2\nNumero (0,1): 3\nNumero (0,2): 4\nNumero (1,0): 2\nNumero (1,1): 3\nNumero (1,2): 4\nNumero (2,0): 2\nNumero (2,1): 3\nNumero (2,2): 4\nNumero (3,0): 2\nNumero (3,1): 3\nNumero (3,2): 4\n\nSuma Col. 0: 8\nSuma Col. 1: 12\nSuma Col. 2: 16",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap07_arreglos_vectores_matrices/problema_079.py",
+        "comando": "python problema_079.py",
+        "corrida": "Numero (0,0): 2\nNumero (0,1): 3\nNumero (0,2): 4\nNumero (1,0): 2\nNumero (1,1): 3\nNumero (1,2): 4\nNumero (2,0): 2\nNumero (2,1): 3\nNumero (2,2): 4\nNumero (3,0): 2\nNumero (3,1): 3\nNumero (3,2): 4\n\nSuma Col. 0: 8\nSuma Col. 1: 12\nSuma Col. 2: 16",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap07_arreglos_vectores_matrices/problema_079.rs",
+        "comando": "rustc problema_079.rs && problema_079.exe",
+        "corrida": "Numero (0,0): 2\nNumero (0,1): 3\nNumero (0,2): 4\nNumero (1,0): 2\nNumero (1,1): 3\nNumero (1,2): 4\nNumero (2,0): 2\nNumero (2,1): 3\nNumero (2,2): 4\nNumero (3,0): 2\nNumero (3,1): 3\nNumero (3,2): 4\n\nSuma Col. 0: 8\nSuma Col. 1: 12\nSuma Col. 2: 16",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "80": {
+      "pseint": {
+        "archivo": "pseint/cap07_arreglos_vectores_matrices/problema_080.psc",
+        "comando": "pseint problema_080.psc --nouser --noinput ...",
+        "corrida": "Numero (0,0): > 2\nNumero (0,1): > 6\nNumero (1,0): > 3\nNumero (1,1): > 8\nNumero (2,0): > 7\nNumero (2,1): > 4\n\nCant. Pares: 4\nCant. Impares: 2",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap07_arreglos_vectores_matrices/Problema080.java",
+        "comando": "javac Problema080.java && java Problema080",
+        "corrida": "Numero (0,0): 2\nNumero (0,1): 6\nNumero (1,0): 3\nNumero (1,1): 8\nNumero (2,0): 7\nNumero (2,1): 4\n\nCant. Pares: 4\nCant. Impares: 2",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap07_arreglos_vectores_matrices/Problema080.cs",
+        "comando": "csc Problema080.cs && Problema080.exe",
+        "corrida": "Numero (0,0): 2\nNumero (0,1): 6\nNumero (1,0): 3\nNumero (1,1): 8\nNumero (2,0): 7\nNumero (2,1): 4\n\nCant. Pares: 4\nCant. Impares: 2",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap07_arreglos_vectores_matrices/problema_080.py",
+        "comando": "python problema_080.py",
+        "corrida": "Numero (0,0): 2\nNumero (0,1): 6\nNumero (1,0): 3\nNumero (1,1): 8\nNumero (2,0): 7\nNumero (2,1): 4\n\nCant. Pares: 4\nCant. Impares: 2",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap07_arreglos_vectores_matrices/problema_080.rs",
+        "comando": "rustc problema_080.rs && problema_080.exe",
+        "corrida": "Numero (0,0): 2\nNumero (0,1): 6\nNumero (1,0): 3\nNumero (1,1): 8\nNumero (2,0): 7\nNumero (2,1): 4\n\nCant. Pares: 4\nCant. Impares: 2",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "81": {
+      "pseint": {
+        "archivo": "pseint/cap07_arreglos_vectores_matrices/problema_081.psc",
+        "comando": "pseint problema_081.psc --nouser --noinput ...",
+        "corrida": "Numero (0,0): > 4\nNumero (0,1): > 2\nNumero (0,2): > 5\nNumero (1,0): > 6\nNumero (1,1): > 9\nNumero (1,2): > 2\nNumero (2,0): > 7\nNumero (2,1): > 3\nNumero (2,2): > 5\nNumero (3,0): > 1\nNumero (3,1): > 4\nNumero (3,2): > 8\nNumero a buscar: > 8\n\nRespuesta: SI EXISTE\nPosicion 1era Dim.: 3\nPosicion 2da Dim.: 2",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap07_arreglos_vectores_matrices/Problema081.java",
+        "comando": "javac Problema081.java && java Problema081",
+        "corrida": "Numero (0,0): 4\nNumero (0,1): 2\nNumero (0,2): 5\nNumero (1,0): 6\nNumero (1,1): 9\nNumero (1,2): 2\nNumero (2,0): 7\nNumero (2,1): 3\nNumero (2,2): 5\nNumero (3,0): 1\nNumero (3,1): 4\nNumero (3,2): 8\nNumero a buscar: 8\n\nRespuesta: SI EXISTE\nPosicion 1era Dim.: 3\nPosicion 2da Dim.: 2",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap07_arreglos_vectores_matrices/Problema081.cs",
+        "comando": "csc Problema081.cs && Problema081.exe",
+        "corrida": "Numero (0,0): 4\nNumero (0,1): 2\nNumero (0,2): 5\nNumero (1,0): 6\nNumero (1,1): 9\nNumero (1,2): 2\nNumero (2,0): 7\nNumero (2,1): 3\nNumero (2,2): 5\nNumero (3,0): 1\nNumero (3,1): 4\nNumero (3,2): 8\nNumero a buscar: 8\n\nRespuesta: SI EXISTE\nPosicion 1era Dim.: 3\nPosicion 2da Dim.: 2",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap07_arreglos_vectores_matrices/problema_081.py",
+        "comando": "python problema_081.py",
+        "corrida": "Numero (0,0): 4\nNumero (0,1): 2\nNumero (0,2): 5\nNumero (1,0): 6\nNumero (1,1): 9\nNumero (1,2): 2\nNumero (2,0): 7\nNumero (2,1): 3\nNumero (2,2): 5\nNumero (3,0): 1\nNumero (3,1): 4\nNumero (3,2): 8\nNumero a buscar: 8\n\nRespuesta: SI EXISTE\nPosicion 1era Dim.: 3\nPosicion 2da Dim.: 2",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap07_arreglos_vectores_matrices/problema_081.rs",
+        "comando": "rustc problema_081.rs && problema_081.exe",
+        "corrida": "Numero (0,0): 4\nNumero (0,1): 2\nNumero (0,2): 5\nNumero (1,0): 6\nNumero (1,1): 9\nNumero (1,2): 2\nNumero (2,0): 7\nNumero (2,1): 3\nNumero (2,2): 5\nNumero (3,0): 1\nNumero (3,1): 4\nNumero (3,2): 8\nNumero a buscar: 8\n\nRespuesta: SI EXISTE\nPosicion 1era Dim.: 3\nPosicion 2da Dim.: 2",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "82": {
+      "pseint": {
+        "archivo": "pseint/cap07_arreglos_vectores_matrices/problema_082.psc",
+        "comando": "pseint problema_082.psc --nouser --noinput ...",
+        "corrida": "Arreglo A\n==========\nNumero (0,0): > 2\nNumero (0,1): > 2\nNumero (1,0): > 2\nNumero (1,1): > 2\n\nArreglo B\n==========\nNumero (0,0): > 4\nNumero (0,1): > 4\nNumero (1,0): > 4\nNumero (1,1): > 4\n\nArreglo C\n==========\nNumero (0,0): 6\nNumero (0,1): 6\nNumero (1,0): 6\nNumero (1,1): 6",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap07_arreglos_vectores_matrices/Problema082.java",
+        "comando": "javac Problema082.java && java Problema082",
+        "corrida": "Arreglo A\n==========\nNumero (0,0): 2\nNumero (0,1): 2\nNumero (1,0): 2\nNumero (1,1): 2\n\nArreglo B\n==========\nNumero (0,0): 4\nNumero (0,1): 4\nNumero (1,0): 4\nNumero (1,1): 4\n\nArreglo C\n==========\nNumero (0,0): 6\nNumero (0,1): 6\nNumero (1,0): 6\nNumero (1,1): 6",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap07_arreglos_vectores_matrices/Problema082.cs",
+        "comando": "csc Problema082.cs && Problema082.exe",
+        "corrida": "Arreglo A\n==========\nNumero (0,0): 2\nNumero (0,1): 2\nNumero (1,0): 2\nNumero (1,1): 2\n\nArreglo B\n==========\nNumero (0,0): 4\nNumero (0,1): 4\nNumero (1,0): 4\nNumero (1,1): 4\n\nArreglo C\n==========\nNumero (0,0): 6\nNumero (0,1): 6\nNumero (1,0): 6\nNumero (1,1): 6",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap07_arreglos_vectores_matrices/problema_082.py",
+        "comando": "python problema_082.py",
+        "corrida": "Arreglo A\n==========\nNumero (0,0): 2\nNumero (0,1): 2\nNumero (1,0): 2\nNumero (1,1): 2\n\nArreglo B\n==========\nNumero (0,0): 4\nNumero (0,1): 4\nNumero (1,0): 4\nNumero (1,1): 4\n\nArreglo C\n==========\nNumero (0,0): 6\nNumero (0,1): 6\nNumero (1,0): 6\nNumero (1,1): 6",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap07_arreglos_vectores_matrices/problema_082.rs",
+        "comando": "rustc problema_082.rs && problema_082.exe",
+        "corrida": "Arreglo A\n==========\nNumero (0,0): 2\nNumero (0,1): 2\nNumero (1,0): 2\nNumero (1,1): 2\n\nArreglo B\n==========\nNumero (0,0): 4\nNumero (0,1): 4\nNumero (1,0): 4\nNumero (1,1): 4\n\nArreglo C\n==========\nNumero (0,0): 6\nNumero (0,1): 6\nNumero (1,0): 6\nNumero (1,1): 6",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "83": {
+      "pseint": {
+        "archivo": "pseint/cap07_arreglos_vectores_matrices/problema_083.psc",
+        "comando": "pseint problema_083.psc --nouser --noinput ...",
+        "corrida": "Numero (0,0): > 4\nNumero (0,1): > 2\nNumero (1,0): > 5\nNumero (1,1): > 9\nNumero (2,0): > 8\nNumero (2,1): > 1\n\nMayor: 9",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap07_arreglos_vectores_matrices/Problema083.java",
+        "comando": "javac Problema083.java && java Problema083",
+        "corrida": "Numero (0,0): 4\nNumero (0,1): 2\nNumero (1,0): 5\nNumero (1,1): 9\nNumero (2,0): 8\nNumero (2,1): 1\n\nMayor: 9",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap07_arreglos_vectores_matrices/Problema083.cs",
+        "comando": "csc Problema083.cs && Problema083.exe",
+        "corrida": "Numero (0,0): 4\nNumero (0,1): 2\nNumero (1,0): 5\nNumero (1,1): 9\nNumero (2,0): 8\nNumero (2,1): 1\n\nMayor: 9",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap07_arreglos_vectores_matrices/problema_083.py",
+        "comando": "python problema_083.py",
+        "corrida": "Numero (0,0): 4\nNumero (0,1): 2\nNumero (1,0): 5\nNumero (1,1): 9\nNumero (2,0): 8\nNumero (2,1): 1\n\nMayor: 9",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap07_arreglos_vectores_matrices/problema_083.rs",
+        "comando": "rustc problema_083.rs && problema_083.exe",
+        "corrida": "Numero (0,0): 4\nNumero (0,1): 2\nNumero (1,0): 5\nNumero (1,1): 9\nNumero (2,0): 8\nNumero (2,1): 1\n\nMayor: 9",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "84": {
+      "pseint": {
+        "archivo": "pseint/cap07_arreglos_vectores_matrices/problema_084.psc",
+        "comando": "pseint problema_084.psc --nouser --noinput ...",
+        "corrida": "Numero (0,0): > 3\nNumero (0,1): > 3\nNumero (1,0): > 2\nNumero (1,1): > 2\nNumero (2,0): > 1\nNumero (2,1): > 1\n\nOrdenado por columnas\nNumero (0,0): 1\nNumero (0,1): 1\nNumero (1,0): 2\nNumero (1,1): 2\nNumero (2,0): 3\nNumero (2,1): 3",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap07_arreglos_vectores_matrices/Problema084.java",
+        "comando": "javac Problema084.java && java Problema084",
+        "corrida": "Numero (0,0): 3\nNumero (0,1): 3\nNumero (1,0): 2\nNumero (1,1): 2\nNumero (2,0): 1\nNumero (2,1): 1\n\nOrdenado por columnas\nNumero (0,0): 1\nNumero (0,1): 1\nNumero (1,0): 2\nNumero (1,1): 2\nNumero (2,0): 3\nNumero (2,1): 3",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap07_arreglos_vectores_matrices/Problema084.cs",
+        "comando": "csc Problema084.cs && Problema084.exe",
+        "corrida": "Numero (0,0): 3\nNumero (0,1): 3\nNumero (1,0): 2\nNumero (1,1): 2\nNumero (2,0): 1\nNumero (2,1): 1\n\nOrdenado por columnas\nNumero (0,0): 1\nNumero (0,1): 1\nNumero (1,0): 2\nNumero (1,1): 2\nNumero (2,0): 3\nNumero (2,1): 3",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap07_arreglos_vectores_matrices/problema_084.py",
+        "comando": "python problema_084.py",
+        "corrida": "Numero (0,0): 3\nNumero (0,1): 3\nNumero (1,0): 2\nNumero (1,1): 2\nNumero (2,0): 1\nNumero (2,1): 1\n\nOrdenado por columnas\nNumero (0,0): 1\nNumero (0,1): 1\nNumero (1,0): 2\nNumero (1,1): 2\nNumero (2,0): 3\nNumero (2,1): 3",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap07_arreglos_vectores_matrices/problema_084.rs",
+        "comando": "rustc problema_084.rs && problema_084.exe",
+        "corrida": "Numero (0,0): 3\nNumero (0,1): 3\nNumero (1,0): 2\nNumero (1,1): 2\nNumero (2,0): 1\nNumero (2,1): 1\n\nOrdenado por columnas\nNumero (0,0): 1\nNumero (0,1): 1\nNumero (1,0): 2\nNumero (1,1): 2\nNumero (2,0): 3\nNumero (2,1): 3",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "85": {
+      "pseint": {
+        "archivo": "pseint/cap07_arreglos_vectores_matrices/problema_085.psc",
+        "comando": "pseint problema_085.psc --nouser --noinput ...",
+        "corrida": "Numero (0,0): > 9\nNumero (0,1): > 8\nNumero (0,2): > 7\nNumero (1,0): > 6\nNumero (1,1): > 5\nNumero (1,2): > 4\nNumero (2,0): > 3\nNumero (2,1): > 2\nNumero (2,2): > 1\n\nOrdenado\nNumero (0,0): 1\nNumero (0,1): 2\nNumero (0,2): 3\nNumero (1,0): 4\nNumero (1,1): 5\nNumero (1,2): 6\nNumero (2,0): 7\nNumero (2,1): 8\nNumero (2,2): 9",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap07_arreglos_vectores_matrices/Problema085.java",
+        "comando": "javac Problema085.java && java Problema085",
+        "corrida": "Numero (0,0): 9\nNumero (0,1): 8\nNumero (0,2): 7\nNumero (1,0): 6\nNumero (1,1): 5\nNumero (1,2): 4\nNumero (2,0): 3\nNumero (2,1): 2\nNumero (2,2): 1\n\nOrdenado\nNumero (0,0): 1\nNumero (0,1): 2\nNumero (0,2): 3\nNumero (1,0): 4\nNumero (1,1): 5\nNumero (1,2): 6\nNumero (2,0): 7\nNumero (2,1): 8\nNumero (2,2): 9",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap07_arreglos_vectores_matrices/Problema085.cs",
+        "comando": "csc Problema085.cs && Problema085.exe",
+        "corrida": "Numero (0,0): 9\nNumero (0,1): 8\nNumero (0,2): 7\nNumero (1,0): 6\nNumero (1,1): 5\nNumero (1,2): 4\nNumero (2,0): 3\nNumero (2,1): 2\nNumero (2,2): 1\n\nOrdenado\nNumero (0,0): 1\nNumero (0,1): 2\nNumero (0,2): 3\nNumero (1,0): 4\nNumero (1,1): 5\nNumero (1,2): 6\nNumero (2,0): 7\nNumero (2,1): 8\nNumero (2,2): 9",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap07_arreglos_vectores_matrices/problema_085.py",
+        "comando": "python problema_085.py",
+        "corrida": "Numero (0,0): 9\nNumero (0,1): 8\nNumero (0,2): 7\nNumero (1,0): 6\nNumero (1,1): 5\nNumero (1,2): 4\nNumero (2,0): 3\nNumero (2,1): 2\nNumero (2,2): 1\n\nOrdenado\nNumero (0,0): 1\nNumero (0,1): 2\nNumero (0,2): 3\nNumero (1,0): 4\nNumero (1,1): 5\nNumero (1,2): 6\nNumero (2,0): 7\nNumero (2,1): 8\nNumero (2,2): 9",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap07_arreglos_vectores_matrices/problema_085.rs",
+        "comando": "rustc problema_085.rs && problema_085.exe",
+        "corrida": "Numero (0,0): 9\nNumero (0,1): 8\nNumero (0,2): 7\nNumero (1,0): 6\nNumero (1,1): 5\nNumero (1,2): 4\nNumero (2,0): 3\nNumero (2,1): 2\nNumero (2,2): 1\n\nOrdenado\nNumero (0,0): 1\nNumero (0,1): 2\nNumero (0,2): 3\nNumero (1,0): 4\nNumero (1,1): 5\nNumero (1,2): 6\nNumero (2,0): 7\nNumero (2,1): 8\nNumero (2,2): 9",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "86": {
+      "pseint": {
+        "archivo": "pseint/cap08_cadenas_caracteres/problema_086.psc",
+        "comando": "pseint problema_086.psc --nouser --noinput ...",
+        "corrida": "Nombre: > Ricardo\n\nCantidad: 7",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap08_cadenas_caracteres/Problema086.java",
+        "comando": "javac Problema086.java && java Problema086",
+        "corrida": "Nombre: Ricardo\n\nCantidad: 7",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap08_cadenas_caracteres/Problema086.cs",
+        "comando": "csc Problema086.cs && Problema086.exe",
+        "corrida": "Nombre: Ricardo\n\nCantidad: 7",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap08_cadenas_caracteres/problema_086.py",
+        "comando": "python problema_086.py",
+        "corrida": "Nombre: Ricardo\n\nCantidad: 7",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap08_cadenas_caracteres/problema_086.rs",
+        "comando": "rustc problema_086.rs && problema_086.exe",
+        "corrida": "Nombre: Ricardo\n\nCantidad: 7",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "87": {
+      "pseint": {
+        "archivo": "pseint/cap08_cadenas_caracteres/problema_087.psc",
+        "comando": "pseint problema_087.psc --nouser --noinput ...",
+        "corrida": "Nombre: > Ricardo\nApellido: > Marcelo\n\nNombre y Apellido: RICARDO, MARCELO",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap08_cadenas_caracteres/Problema087.java",
+        "comando": "javac Problema087.java && java Problema087",
+        "corrida": "Nombre: Ricardo\nApellido: Marcelo\n\nNombre y Apellido: RICARDO, MARCELO",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap08_cadenas_caracteres/Problema087.cs",
+        "comando": "csc Problema087.cs && Problema087.exe",
+        "corrida": "Nombre: Ricardo\nApellido: Marcelo\n\nNombre y Apellido: RICARDO, MARCELO",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap08_cadenas_caracteres/problema_087.py",
+        "comando": "python problema_087.py",
+        "corrida": "Nombre: Ricardo\nApellido: Marcelo\n\nNombre y Apellido: RICARDO, MARCELO",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap08_cadenas_caracteres/problema_087.rs",
+        "comando": "rustc problema_087.rs && problema_087.exe",
+        "corrida": "Nombre: Ricardo\nApellido: Marcelo\n\nNombre y Apellido: RICARDO, MARCELO",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "88": {
+      "pseint": {
+        "archivo": "pseint/cap08_cadenas_caracteres/problema_088.psc",
+        "comando": "pseint problema_088.psc --nouser --noinput ...",
+        "corrida": "Caracter: > A\n\nASCII: 65",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap08_cadenas_caracteres/Problema088.java",
+        "comando": "javac Problema088.java && java Problema088",
+        "corrida": "Caracter: A\n\nASCII: 65",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap08_cadenas_caracteres/Problema088.cs",
+        "comando": "csc Problema088.cs && Problema088.exe",
+        "corrida": "Caracter: A\n\nASCII: 65",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap08_cadenas_caracteres/problema_088.py",
+        "comando": "python problema_088.py",
+        "corrida": "Caracter: A\n\nASCII: 65",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap08_cadenas_caracteres/problema_088.rs",
+        "comando": "rustc problema_088.rs && problema_088.exe",
+        "corrida": "Caracter: A\n\nASCII: 65",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "89": {
+      "pseint": {
+        "archivo": "pseint/cap08_cadenas_caracteres/problema_089.psc",
+        "comando": "pseint problema_089.psc --nouser --noinput ...",
+        "corrida": "Letra: > e\n\nRespuesta: ES VOCAL",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap08_cadenas_caracteres/Problema089.java",
+        "comando": "javac Problema089.java && java Problema089",
+        "corrida": "Letra: e\n\nRespuesta: ES VOCAL",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap08_cadenas_caracteres/Problema089.cs",
+        "comando": "csc Problema089.cs && Problema089.exe",
+        "corrida": "Letra: e\n\nRespuesta: ES VOCAL",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap08_cadenas_caracteres/problema_089.py",
+        "comando": "python problema_089.py",
+        "corrida": "Letra: e\n\nRespuesta: ES VOCAL",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap08_cadenas_caracteres/problema_089.rs",
+        "comando": "rustc problema_089.rs && problema_089.exe",
+        "corrida": "Letra: e\n\nRespuesta: ES VOCAL",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "90": {
+      "pseint": {
+        "archivo": "pseint/cap08_cadenas_caracteres/problema_090.psc",
+        "comando": "pseint problema_090.psc --nouser --noinput ...",
+        "corrida": "Caracter: > %\n\nResultado: ES SIMBOLO",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap08_cadenas_caracteres/Problema090.java",
+        "comando": "javac Problema090.java && java Problema090",
+        "corrida": "Caracter: %\n\nResultado: ES SIMBOLO",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap08_cadenas_caracteres/Problema090.cs",
+        "comando": "csc Problema090.cs && Problema090.exe",
+        "corrida": "Caracter: %\n\nResultado: ES SIMBOLO",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap08_cadenas_caracteres/problema_090.py",
+        "comando": "python problema_090.py",
+        "corrida": "Caracter: %\n\nResultado: ES SIMBOLO",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap08_cadenas_caracteres/problema_090.rs",
+        "comando": "rustc problema_090.rs && problema_090.exe",
+        "corrida": "Caracter: %\n\nResultado: ES SIMBOLO",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "91": {
+      "pseint": {
+        "archivo": "pseint/cap08_cadenas_caracteres/problema_091.psc",
+        "comando": "pseint problema_091.psc --nouser --noinput ...",
+        "corrida": "Nombre: > Ricardo\nCantidad: > 3\n\nRespuesta: Ric",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap08_cadenas_caracteres/Problema091.java",
+        "comando": "javac Problema091.java && java Problema091",
+        "corrida": "Nombre: Ricardo\nCantidad: 3\n\nRespuesta: Ric",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap08_cadenas_caracteres/Problema091.cs",
+        "comando": "csc Problema091.cs && Problema091.exe",
+        "corrida": "Nombre: Ricardo\nCantidad: 3\n\nRespuesta: Ric",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap08_cadenas_caracteres/problema_091.py",
+        "comando": "python problema_091.py",
+        "corrida": "Nombre: Ricardo\nCantidad: 3\n\nRespuesta: Ric",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap08_cadenas_caracteres/problema_091.rs",
+        "comando": "rustc problema_091.rs && problema_091.exe",
+        "corrida": "Nombre: Ricardo\nCantidad: 3\n\nRespuesta: Ric",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "92": {
+      "pseint": {
+        "archivo": "pseint/cap08_cadenas_caracteres/problema_092.psc",
+        "comando": "pseint problema_092.psc --nouser --noinput ...",
+        "corrida": "Nombre: > Peggy\n\nCodigo: Pgy5",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap08_cadenas_caracteres/Problema092.java",
+        "comando": "javac Problema092.java && java Problema092",
+        "corrida": "Nombre: Peggy\n\nCodigo: Pgy5",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap08_cadenas_caracteres/Problema092.cs",
+        "comando": "csc Problema092.cs && Problema092.exe",
+        "corrida": "Nombre: Peggy\n\nCodigo: Pgy5",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap08_cadenas_caracteres/problema_092.py",
+        "comando": "python problema_092.py",
+        "corrida": "Nombre: Peggy\n\nCodigo: Pgy5",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap08_cadenas_caracteres/problema_092.rs",
+        "comando": "rustc problema_092.rs && problema_092.exe",
+        "corrida": "Nombre: Peggy\n\nCodigo: Pgy5",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "93": {
+      "pseint": {
+        "archivo": "pseint/cap08_cadenas_caracteres/problema_093.psc",
+        "comando": "pseint problema_093.psc --nouser --noinput ...",
+        "corrida": "Frase: > El que estudia triunfa\nLetra: > e\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap08_cadenas_caracteres/Problema093.java",
+        "comando": "javac Problema093.java && java Problema093",
+        "corrida": "Frase: El que estudia triunfa\nLetra: e\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap08_cadenas_caracteres/Problema093.cs",
+        "comando": "csc Problema093.cs && Problema093.exe",
+        "corrida": "Frase: El que estudia triunfa\nLetra: e\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap08_cadenas_caracteres/problema_093.py",
+        "comando": "python problema_093.py",
+        "corrida": "Frase: El que estudia triunfa\nLetra: e\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap08_cadenas_caracteres/problema_093.rs",
+        "comando": "rustc problema_093.rs && problema_093.exe",
+        "corrida": "Frase: El que estudia triunfa\nLetra: e\n\nCantidad: 3",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "94": {
+      "pseint": {
+        "archivo": "pseint/cap08_cadenas_caracteres/problema_094.psc",
+        "comando": "pseint problema_094.psc --nouser --noinput ...",
+        "corrida": "Frase: > Paso a paso se llega a lejos\n\nFrase sin espacios: Pasoapasosellegaalejos",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap08_cadenas_caracteres/Problema094.java",
+        "comando": "javac Problema094.java && java Problema094",
+        "corrida": "Frase: Paso a paso se llega a lejos\n\nFrase sin espacios: Pasoapasosellegaalejos",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap08_cadenas_caracteres/Problema094.cs",
+        "comando": "csc Problema094.cs && Problema094.exe",
+        "corrida": "Frase: Paso a paso se llega a lejos\n\nFrase sin espacios: Pasoapasosellegaalejos",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap08_cadenas_caracteres/problema_094.py",
+        "comando": "python problema_094.py",
+        "corrida": "Frase: Paso a paso se llega a lejos\n\nFrase sin espacios: Pasoapasosellegaalejos",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap08_cadenas_caracteres/problema_094.rs",
+        "comando": "rustc problema_094.rs && problema_094.exe",
+        "corrida": "Frase: Paso a paso se llega a lejos\n\nFrase sin espacios: Pasoapasosellegaalejos",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "95": {
+      "pseint": {
+        "archivo": "pseint/cap08_cadenas_caracteres/problema_095.psc",
+        "comando": "pseint problema_095.psc --nouser --noinput ...",
+        "corrida": "Frase: > Autor del libro ricardomarcelo@hotmail.com\n\nFrase encriptada: Autor*del*libro*ricardomarcelo@hotmail.com",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap08_cadenas_caracteres/Problema095.java",
+        "comando": "javac Problema095.java && java Problema095",
+        "corrida": "Frase: Autor del libro ricardomarcelo@hotmail.com\n\nFrase encriptada: Autor*del*libro*ricardomarcelo@hotmail.com",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap08_cadenas_caracteres/Problema095.cs",
+        "comando": "csc Problema095.cs && Problema095.exe",
+        "corrida": "Frase: Autor del libro ricardomarcelo@hotmail.com\n\nFrase encriptada: Autor*del*libro*ricardomarcelo@hotmail.com",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap08_cadenas_caracteres/problema_095.py",
+        "comando": "python problema_095.py",
+        "corrida": "Frase: Autor del libro ricardomarcelo@hotmail.com\n\nFrase encriptada: Autor*del*libro*ricardomarcelo@hotmail.com",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap08_cadenas_caracteres/problema_095.rs",
+        "comando": "rustc problema_095.rs && problema_095.exe",
+        "corrida": "Frase: Autor del libro ricardomarcelo@hotmail.com\n\nFrase encriptada: Autor*del*libro*ricardomarcelo@hotmail.com",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "96": {
+      "pseint": {
+        "archivo": "pseint/cap09_subalgoritmos/problema_096.psc",
+        "comando": "pseint problema_096.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 568\nNumero 2: > 454\n\nSuma: 1022",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap09_subalgoritmos/Problema096.java",
+        "comando": "javac Problema096.java && java Problema096",
+        "corrida": "Numero 1: 568\nNumero 2: 454\n\nSuma: 1022",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap09_subalgoritmos/Problema096.cs",
+        "comando": "csc Problema096.cs && Problema096.exe",
+        "corrida": "Numero 1: 568\nNumero 2: 454\n\nSuma: 1022",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap09_subalgoritmos/problema_096.py",
+        "comando": "python problema_096.py",
+        "corrida": "Numero 1: 568\nNumero 2: 454\n\nSuma: 1022",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap09_subalgoritmos/problema_096.rs",
+        "comando": "rustc problema_096.rs && problema_096.exe",
+        "corrida": "Numero 1: 568\nNumero 2: 454\n\nSuma: 1022",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "97": {
+      "pseint": {
+        "archivo": "pseint/cap09_subalgoritmos/problema_097.psc",
+        "comando": "pseint problema_097.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 8\nNumero 2: > 5\n\nMayor: 8",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap09_subalgoritmos/Problema097.java",
+        "comando": "javac Problema097.java && java Problema097",
+        "corrida": "Numero 1: 8\nNumero 2: 5\n\nMayor: 8",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap09_subalgoritmos/Problema097.cs",
+        "comando": "csc Problema097.cs && Problema097.exe",
+        "corrida": "Numero 1: 8\nNumero 2: 5\n\nMayor: 8",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap09_subalgoritmos/problema_097.py",
+        "comando": "python problema_097.py",
+        "corrida": "Numero 1: 8\nNumero 2: 5\n\nMayor: 8",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap09_subalgoritmos/problema_097.rs",
+        "comando": "rustc problema_097.rs && problema_097.exe",
+        "corrida": "Numero 1: 8\nNumero 2: 5\n\nMayor: 8",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "98": {
+      "pseint": {
+        "archivo": "pseint/cap09_subalgoritmos/problema_098.psc",
+        "comando": "pseint problema_098.psc --nouser --noinput ...",
+        "corrida": "Numero: > 9\n\nResultado: IMPAR",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap09_subalgoritmos/Problema098.java",
+        "comando": "javac Problema098.java && java Problema098",
+        "corrida": "Numero: 9\n\nResultado: IMPAR",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap09_subalgoritmos/Problema098.cs",
+        "comando": "csc Problema098.cs && Problema098.exe",
+        "corrida": "Numero: 9\n\nResultado: IMPAR",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap09_subalgoritmos/problema_098.py",
+        "comando": "python problema_098.py",
+        "corrida": "Numero: 9\n\nResultado: IMPAR",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap09_subalgoritmos/problema_098.rs",
+        "comando": "rustc problema_098.rs && problema_098.exe",
+        "corrida": "Numero: 9\n\nResultado: IMPAR",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "99": {
+      "pseint": {
+        "archivo": "pseint/cap09_subalgoritmos/problema_099.psc",
+        "comando": "pseint problema_099.psc --nouser --noinput ...",
+        "corrida": "Numero: > 123456\n\nCant. Digitos: 6",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap09_subalgoritmos/Problema099.java",
+        "comando": "javac Problema099.java && java Problema099",
+        "corrida": "Numero: 123456\n\nCant. Digitos: 6",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap09_subalgoritmos/Problema099.cs",
+        "comando": "csc Problema099.cs && Problema099.exe",
+        "corrida": "Numero: 123456\n\nCant. Digitos: 6",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap09_subalgoritmos/problema_099.py",
+        "comando": "python problema_099.py",
+        "corrida": "Numero: 123456\n\nCant. Digitos: 6",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap09_subalgoritmos/problema_099.rs",
+        "comando": "rustc problema_099.rs && problema_099.exe",
+        "corrida": "Numero: 123456\n\nCant. Digitos: 6",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "100": {
+      "pseint": {
+        "archivo": "pseint/cap09_subalgoritmos/problema_100.psc",
+        "comando": "pseint problema_100.psc --nouser --noinput ...",
+        "corrida": "Numero: > 3\n\nFactorial: 6",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap09_subalgoritmos/Problema100.java",
+        "comando": "javac Problema100.java && java Problema100",
+        "corrida": "Numero: 3\n\nFactorial: 6",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap09_subalgoritmos/Problema100.cs",
+        "comando": "csc Problema100.cs && Problema100.exe",
+        "corrida": "Numero: 3\n\nFactorial: 6",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap09_subalgoritmos/problema_100.py",
+        "comando": "python problema_100.py",
+        "corrida": "Numero: 3\n\nFactorial: 6",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap09_subalgoritmos/problema_100.rs",
+        "comando": "rustc problema_100.rs && problema_100.exe",
+        "corrida": "Numero: 3\n\nFactorial: 6",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "101": {
+      "pseint": {
+        "archivo": "pseint/cap09_subalgoritmos/problema_101.psc",
+        "comando": "pseint problema_101.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 2\nNumero 2: > 2\nNumero 3: > 2\nNumero 4: > 2\nNumero 5: > 2\n\nSuma: 10",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap09_subalgoritmos/Problema101.java",
+        "comando": "javac Problema101.java && java Problema101",
+        "corrida": "Numero 1: 2\nNumero 2: 2\nNumero 3: 2\nNumero 4: 2\nNumero 5: 2\n\nSuma: 10",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap09_subalgoritmos/Problema101.cs",
+        "comando": "csc Problema101.cs && Problema101.exe",
+        "corrida": "Numero 1: 2\nNumero 2: 2\nNumero 3: 2\nNumero 4: 2\nNumero 5: 2\n\nSuma: 10",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap09_subalgoritmos/problema_101.py",
+        "comando": "python problema_101.py",
+        "corrida": "Numero 1: 2\nNumero 2: 2\nNumero 3: 2\nNumero 4: 2\nNumero 5: 2\n\nSuma: 10",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap09_subalgoritmos/problema_101.rs",
+        "comando": "rustc problema_101.rs && problema_101.exe",
+        "corrida": "Numero 1: 2\nNumero 2: 2\nNumero 3: 2\nNumero 4: 2\nNumero 5: 2\n\nSuma: 10",
+        "exito": true,
+        "error": ""
+      }
+    },
+    "102": {
+      "pseint": {
+        "archivo": "pseint/cap09_subalgoritmos/problema_102.psc",
+        "comando": "pseint problema_102.psc --nouser --noinput ...",
+        "corrida": "Numero 1: > 4\nNumero 2: > 3\nNumero 3: > 2\nNumero 4: > 1\n\nOrdenado\nNumero 1: 1\nNumero 2: 2\nNumero 3: 3\nNumero 4: 4",
+        "exito": true,
+        "error": ""
+      },
+      "java": {
+        "archivo": "java/cap09_subalgoritmos/Problema102.java",
+        "comando": "javac Problema102.java && java Problema102",
+        "corrida": "Numero 1: 4\nNumero 2: 3\nNumero 3: 2\nNumero 4: 1\n\nOrdenado\nNumero 1: 1\nNumero 2: 2\nNumero 3: 3\nNumero 4: 4",
+        "exito": true,
+        "error": ""
+      },
+      "csharp": {
+        "archivo": "csharp/cap09_subalgoritmos/Problema102.cs",
+        "comando": "csc Problema102.cs && Problema102.exe",
+        "corrida": "Numero 1: 4\nNumero 2: 3\nNumero 3: 2\nNumero 4: 1\n\nOrdenado\nNumero 1: 1\nNumero 2: 2\nNumero 3: 3\nNumero 4: 4",
+        "exito": true,
+        "error": ""
+      },
+      "python": {
+        "archivo": "python/cap09_subalgoritmos/problema_102.py",
+        "comando": "python problema_102.py",
+        "corrida": "Numero 1: 4\nNumero 2: 3\nNumero 3: 2\nNumero 4: 1\n\nOrdenado\nNumero 1: 1\nNumero 2: 2\nNumero 3: 3\nNumero 4: 4",
+        "exito": true,
+        "error": ""
+      },
+      "rust": {
+        "archivo": "rust/cap09_subalgoritmos/problema_102.rs",
+        "comando": "rustc problema_102.rs && problema_102.exe",
+        "corrida": "Numero 1: 4\nNumero 2: 3\nNumero 3: 2\nNumero 4: 1\n\nOrdenado\nNumero 1: 1\nNumero 2: 2\nNumero 3: 3\nNumero 4: 4",
+        "exito": true,
+        "error": ""
+      }
+    }
+  }
+}
